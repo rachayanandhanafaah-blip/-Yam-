@@ -9,6 +9,7 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
+// • v3.10.3 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): คู่ดาวตำราหลักจัดตามหัวเรื่อง – (๑) แสดงใต้แต่ละเรื่องใน "จับยามเฉพาะเรื่อง" ตามเรือนของเรื่อง (TOPICS.cells) + ป้าย 📗 จำนวนบนแถว (๒) กล่องตรวจผังจัดหัวข้อตามเรื่อง/เรือน · เรือนที่ไม่มีเรื่อง (อัตตะ ตนุ หินะ มัชฌิมา) = ตัวผู้ถาม · ภาพรวม · คู่กลางแสดงฉายาแทนข้อความว่าง · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.2 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): บรรทัดคู่ดาวในกล่องตรวจผัง ๙ ฐาน ใช้ KB ตำราหลักฉบับเต็ม (M1-PB ดาว×ฐานบวก น.๖๕–๖๗ · M1-PP ดาวคู่ น.๔๙–๕๔) – เรื่อง (เรือน) + ชื่อคู่/ฉายา + คำอธิบาย + เช็กเรือนเสีย (คู่มีเงื่อนไข ๑-๗ ๒-๕ กลับเป็นศัตรู) · ๑-๖ = ข้อยกเว้นตำราหลัก (M1-PP-002) · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.1 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): กล่องตรวจผัง ๙ ฐาน เทียบตำราหลักรายคู่ – ข้อที่ซ้ำ/ยืนยันตำราหลัก แสดงข้อความตำราหลักบรรทัดเดียว · ข้อที่ขัดแย้ง (เช่น ๑-๖ คู่สมพล) แสดงเป็นมุมมองตำรารอง C พร้อมข้อความตำราหลักเทียบ · ข้อ B คงในกล่อง 📗 · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.0 (อัปเดตล่าสุด ๒๘ พ.ย. ๒๕๖๙ เวลา ๑๖:๐๐ น. · ผสานองค์ความรู้จับยามจาก Satta7 v5.2.3 · คะแนนและวิเจ็ตไม่เปลี่ยน · คงผัง/ตารางและฟังก์ชันแตะเลขเดิมครบทั้ง ๔ แท็บ) – (๑) เพิ่มแถบฤกษ์ย่อย ๙ ช่วงในยาม ๙๐ นาที (ช่วงละ ๑๐ นาที · S9-P4-082..092) แบบแตะดูล่วงหน้าได้ในแท็บภาพรวมและยามอัฐกาล + ตาราง ๑๖ ยาม/วิธีไล่ยาม (M1 น.๘๘–๑๐๐ · S9-P5-001..018) (๒) เอนจินตรวจผัง ๙ ฐานอัตโนมัติ (secondary_s9_full.tp ๙๖ ข้อ + หลักทั่วไป ๒๒ ข้อ · pair/chon/pin/chain/chain3 พร้อมพิกัดผังชัดและตัวกรอง pseg/hseg/seg/bseg) + ดาวจร×ฐานบวก ๑๓ ข้อ (transit_secondary_s9) + เกร็ด S7 คัดเฉพาะบริบทจับยาม ๔๙ ข้อ (๓) มาตรฐานแสดงผลร่วมกับ Satta7: คะแนนยึดตำราหลักทั้งหมด · ตำรารองไม่คิดคะแนน · หน้าภาพรวมใช้กล่องรวม "📗 มุมมองตำรารอง" ไม่ระบุเลขเล่ม ติดรหัส Ref ย่อท้ายข้อ + กล่องพับสารบัญอ้างอิงตำรา (ref_catalog ๘ แหล่ง)
@@ -56,10 +57,10 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.2";
+const VERSION = "3.10.3";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
-const BUILD_AT = "2026-12-01T18:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
+const BUILD_AT = "2026-12-01T21:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
 const APP = "สัตตเลขลักษณากาล";
 
 // ================= ตั้งค่า =================
@@ -2431,7 +2432,7 @@ const M1_PP = {
   "คู่ธาตุ": ["M1-PP-001", "ให้คุณด้านความมั่นคง พร้อมมูล สำเร็จต่อเนื่องยืนยาว"],
   "คู่สมพล": ["M1-PP-002", "ให้คุณด้านการคุ้มครอง พละกำลัง ความร่วมมือจากคนหมู่มาก เหมาะงานสังคมส่วนรวม"],
   "คู่ศัตรู": ["M1-PP-005", "ตัดทอนความดี เกิดอุปสรรค เจ็บป่วย คดีความ ยิ่งชนทุสถานภพยิ่งสาหัส"],
-  "คู่กลาง": ["M1-PP-006", "คู่ที่ไม่เข้าพวกดาวคู่ ถือเป็นคู่กลาง"]
+  "คู่กลาง": ["M1-PP-006", "ไม่จัดเป็นคู่ดีหรือคู่ร้าย"]
 };
 const M1_PAIR = {   // [ชนิดใน M1_PP, ชื่อที่แสดง, ฉายา, Ref M1-PB, (เงื่อนไขกลับเป็นศัตรูเมื่อตกเรือนเสีย)]
   "1-2": ["คู่กลาง", "คู่กลาง", "คู่ครัวเรือน, คู่ผัวเมีย", "M1-PB-009"],
@@ -2464,11 +2465,11 @@ function s9MainLine(pk, cells) {
   const [ty, name, nick, pb, turn] = m, good = ty === "คู่มิตร" || ty === "คู่ธาตุ" || ty === "คู่สมพล", enemy = ty === "คู่ศัตรู";
   const ok = [], bad = [];
   for (const c of cells || []) { const arr = isBadHouse(c.house, c.row) ? bad : ok; if (!arr.includes(c.house)) arr.push(c.house); }
-  const parts = [], refs = [pb, M1_PP[ty][0]];
-  if (ok.length || !bad.length) parts.push({ bad: false, houses: ok, text: M1_PP[ty][1] });
+  const parts = [], refs = [pb, M1_PP[ty][0]], base = ty === "คู่กลาง" ? `${M1_PP[ty][1]} · ภาพของคู่: ${nick}` : M1_PP[ty][1];
+  if (ok.length || !bad.length) parts.push({ bad: false, houses: ok, text: base });
   if (bad.length) {
     if (turn) { parts.push({ bad: true, houses: bad, turn: `${turn[1]} (${turn[2]})`, text: `ตกเรือนเสีย กลับเป็น${turn[1]} (${turn[2]}) · ${M1_PP[turn[0]][1]}` }); if (!refs.includes(M1_PP[turn[0]][0])) refs.push(M1_PP[turn[0]][0]); }
-    else parts.push({ bad: true, houses: bad, text: `${M1_PP[ty][1]} · ตกเรือนเสีย${good ? " ผลดีลดลง" : enemy ? " โทษหนักขึ้น" : ""}` });
+    else parts.push({ bad: true, houses: bad, text: `${base} · ตกเรือนเสีย${good ? " ผลดีลดลง" : enemy ? " โทษหนักขึ้น" : ""}` });
   }
   return { pk, exc: false, name, nick, refs, parts };
 }
@@ -2495,6 +2496,16 @@ function s9SplitHits(hits) {
   sec.sort((a, b) => (a.l === "C" ? 0 : 1) - (b.l === "C" ? 0 : 1));
   return { main: mainU, sec };
 }
+// v3.10.3 (ผู้ใช้สั่ง): คู่ดาวตำราหลัก → รายการต่อเรือน → เรื่องใน TOPICS ที่ใช้เรือนนั้น (แถวและเรือนตรงกัน)
+function s9TopicEntries(main) {
+  const out = [];
+  for (const m of main || []) for (const p of m.parts) {
+    const hs = p.houses.length ? p.houses : [...new Set((m.cells || []).map(c => c.house))];
+    for (const h of hs) { const cs = (m.cells || []).filter(c => c.house === h); out.push({ m, p, h, cells: cs, rows: [...new Set(cs.map(c => c.row))] }); }
+  }
+  return out;
+}
+const s9TopicsOf = e => TOPICS.filter(tp => tp.cells && tp.cells.some(([k, hh]) => hh === e.h && e.rows.includes(k)));
 function evalS9Chart(R, B) {
   const hits = [], general = [];
   const topRows = ["day", "month", "year"], botRows = ["b5", "b6", "b7"];
@@ -2889,7 +2900,13 @@ function dashboardHTML(snap) {
   // v3.10.0 ตำรารองบริบทจับยาม (ไม่คิดคะแนน · คงผัง/ตารางเดิมครบทุกแท็บ)
   const SUB9 = subYam9(ch, when, yamStart);
   const S9_T2 = evalS9Chart(t2.rows, B59);
-  const S9_SP = s9SplitHits(S9_T2.hits);   // v3.10.1: ซ้ำตำราหลัก → main · ขัดแย้ง/เพิ่มเติม → sec
+  const S9_SP = s9SplitHits(S9_T2.hits);
+  const S9_ENT = s9TopicEntries(S9_SP.main);   // v3.10.3: คู่ดาวต่อเรือน (ใช้ทั้งในเรื่องและกล่องตรวจผัง)
+  const s9EntPos = e => [...new Set(e.cells.map(c => `หลัก ${c.col + 1} ${KB_ROW_TH[c.row]}×${KB_ROW_TH[c.br]}`))].join(" ; ");
+  const s9EntH = e => `<div class="kitem"><div class="kch"><span class="kcoord">คู่ ${esc(e.m.pk)} · ${esc(e.h)}</span> <b>${esc(e.m.name)}</b>${e.m.nick && !/ภาพของคู่/.test(e.p.text) ? ` <span class="kmc">${esc(e.m.nick)}</span>` : ""} ${e.m.exc ? `<i class="ktg kc">ข้อยกเว้นตำราหลัก</i>` : ""}</div><div class="ktxt${e.p.bad ? " kbad" : ""}">${e.p.bad ? "<b>⚠ </b>" : ""}${esc(e.p.text)}</div><div class="kmain">พิกัด: ${esc(s9EntPos(e))} ${e.m.refs.map(refTag).join(" ")}</div></div>`;
+  const s9TpEnts = tp => S9_ENT.filter(e => s9TopicsOf(e).includes(tp));
+  const s9TopicCnt = tp => { const L = s9TpEnts(tp); return L.length ? ` <span class="nb s9tc">📗 ${TH(L.length)}${L.some(e => e.p.bad) ? " ⚠" : ""}</span>` : ""; };
+  const s9TopicBlock = tp => { const L = s9TpEnts(tp); return L.length ? `<div class="kbox s9tq"><div class="nxh">📗 คู่ดาวในเรือนของเรื่อง · ตำราหลัก <span class="nb">ไม่คิดคะแนน</span></div>${L.map(s9EntH).join("")}</div>` : ""; };   // v3.10.1: ซ้ำตำราหลัก → main · ขัดแย้ง/เพิ่มเติม → sec
   const S9_TR = evalS9Transit(ch, ch.rows);
   const SUB9_JS = JSON.stringify(SUB9.slots.map(s => ({
     no: TH(s.no), name: s.name, time: s.time, desc: s.desc, id: s.id, now: s.now
@@ -2916,7 +2933,13 @@ function dashboardHTML(snap) {
   const s9Item = (h, tg) => `<div class="kitem"><div class="kch">${h.coords.map(c => `<span class="kcoord">${esc(c)}</span>`).join(" ")} ${lvlTag(h.l)}${tg ? ` <span class="ktgp">${esc(KB_TG_TH[h.tg] || h.tg)}</span>` : ""}</div><div class="ktxt"><b>${esc(h.n)}:</b> ${esc(h.text)} ${refTag(h.id)}</div>${h.mainTxt ? `<div class="kmain">ตำราหลัก: ${esc(h.mainTxt)} ${refTag("M1")}</div>` : ""}</div>`;
   const s9HouseTxt = hs => hs.map(h => `${houseMeanShort(h)} (${h})`).join(" · ");
   const s9Pos = cs => [...new Set(cs.map(c => `หลัก ${c.col + 1} ${KB_ROW_TH[c.row]}×${KB_ROW_TH[c.br]}`))].join(" ; ");
-  const s9MainBox = S9_SP.main.length ? `<div class="ksubh">คู่ดาวตามตำราหลัก (${TH(S9_SP.main.length)} คู่)</div>${S9_SP.main.map(m => `<div class="kitem kmi"><div class="kch"><span class="kcoord">คู่ ${esc(m.pk)}</span> <b>${esc(m.name)}</b>${m.nick ? ` <span class="kmc">${esc(m.nick)}</span>` : ""} ${m.exc ? `<i class="ktg kc">ข้อยกเว้นตำราหลัก</i>` : `<i class="ktg ka">ตำราหลัก</i>`}</div>${m.parts.map(p => `<div class="ktxt${p.bad ? " kbad" : ""}">${p.houses.length ? `<b>${p.bad ? "⚠ " : ""}เรื่อง${esc(s9HouseTxt(p.houses))}:</b> ` : ""}${esc(p.text)}</div>`).join("")}<div class="kmain">พิกัด: ${esc(s9Pos(m.cells))} ${m.refs.map(refTag).join(" ")}</div></div>`).join("")}` : "";
+  const s9MainBox = (() => { if (!S9_ENT.length) return "";
+    const grp = new Map();
+    for (const e of S9_ENT) { const tps = s9TopicsOf(e), key = tps.length ? tps.map(x => x.k).join("|") + "#" + e.h : "#self";
+      if (!grp.has(key)) grp.set(key, { self: !tps.length, h: e.h, head: tps.length ? `${tps[0].ic} ${tps.map(x => x.k).join(" · ")} (${e.h})` : "👤 ตัวผู้ถาม · ภาพรวม (อัตตะ ตนุ หินะ มัชฌิมา)", ord: tps.length ? TOPICS.indexOf(tps[0]) : -1, L: [] });
+      grp.get(key).L.push(e); }
+    const G = [...grp.values()].sort((a, b) => a.ord - b.ord);
+    return `<div class="ksubh">คู่ดาวตามตำราหลัก (${TH(S9_SP.main.length)} คู่ · จัดตามเรื่อง · แตะเรื่องใน "จับยามเฉพาะเรื่อง" ดูได้เช่นกัน)</div>${G.map(g => `<details class="akd s9g"${g.L.some(e => e.p.bad) || g.self ? " open" : ""}><summary>${esc(g.head)} · ${TH(g.L.length)} ข้อ${g.L.some(e => e.p.bad) ? " ⚠" : ""}</summary>${g.L.map(s9EntH).join("")}</details>`).join("")}`; })();
   const s9ChartCard = `<div class="card mn"><div class="h">📗 มุมมองตำรารอง · ตรวจผัง ๙ ฐานอัตโนมัติ <span class="nb">ไม่คิดคะแนน</span></div>
     <div class="sub" style="margin-bottom:6px">ตรวจจากผังตารางสัตตเลขปริเฉทปัจจุบัน เข้าเงื่อนไข <b>${TH(S9_T2.hits.length)}</b> ข้อ · คู่ดาวแสดงตามตำราหลัก (เรื่อง · ชื่อคู่ · คำอธิบาย · เรือนเสีย) · ข้อที่ขัดแย้ง (C) และเพิ่มเติม (B) แสดงเป็นมุมมองตำรารอง</div>
     ${s9MainBox}
@@ -2987,11 +3010,12 @@ function dashboardHTML(snap) {
     const tkH = BT.tkr.items.slice(2).map(x => `<p><i class="sd ${stCls(x.v)}"></i><span>ทักษา ${esc(x.t)}${x.v ? ` ${sgn(x.v)}` : ""}</span></p>`).join("");
     const lk = BT.lucky.map(x => `${esc(x.r)} ${planet(x.p)} <b>${esc(x.col)}</b>${TAKSA_USE[x.r] ? ` <span class="sub">(${esc(TAKSA_USE[x.r])})</span>` : ""}`).join("<br>");
     return `<div class="tq" data-i="${i}">
-    <div class="tqh" data-i="${i}"><span class="tqi">${tp.ic}</span><span class="tqn">${esc(tp.k)}</span><span class="tqd"><i class="sd ${toneCls(BT.tone)}"></i><i class="sd ${toneCls(TR.tone)}"></i></span><b class="tqa ${lv}t">${esc(s.agree.short)}</b><span class="tqc">›</span></div>
+    <div class="tqh" data-i="${i}"><span class="tqi">${tp.ic}</span><span class="tqn">${esc(tp.k)}${s9TopicCnt(tp)}</span><span class="tqd"><i class="sd ${toneCls(BT.tone)}"></i><i class="sd ${toneCls(TR.tone)}"></i></span><b class="tqa ${lv}t">${esc(s.agree.short)}</b><span class="tqc">›</span></div>
     <div class="tqt">${esc(s.say)}</div>
     <div class="tqx" style="display:none">
       ${ansH(s)}
       ${becH(s)}
+      ${s9TopicBlock(tp)}
       <details class="akd"><summary>กลไกและคำตำรา</summary>
       <div class="h" style="margin-top:12px">${SYS.t2} · ${tp.pl ? `ดาว${esc(P[tp.pl].n)} ${TH(tp.pl)} ใน${T2SRC}` : "เรือนของเรื่อง"}</div>
       ${TR.dl.length ? `<div class="tdl">${TR.dl.map(x => `<p>${esc(x)}</p>`).join("")}</div>` : ""}
