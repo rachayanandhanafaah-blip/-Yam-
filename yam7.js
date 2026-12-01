@@ -9,6 +9,7 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
+// • v3.10.17 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง · เลือกจาก mockup): คู่ดาวในเรือนของเรื่องแยก ๒ การ์ด – (ก) ดาว/ฐานรวม (ฐาน ๑–๓ กับฐาน ๔) แบบป้ายเศษส่วน ขอบซ้ายสี ป้ายตามกลุ่มฐานรวม + ชนเสียของดาวตัวบน · (ข) คู่แนวดิ่งฐาน ๕–๗ / ย้ำ แบบวงซ้อนส้ม เลขบนตัวเล็ก เลขฐาน ๕–๗ ตัวใหญ่ หัว “ศุกร์ (๖) จับคู่ เสาร์ (๗) : คู่ศัตรู” + มาตรตามฐานรองรับ · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.16 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): แก้สีช่องดาวจร ณ ยามจรตอนแตะเลข – ถ้าช่องนั้นเป็นเลขที่แตะหรือเลขคู่ (ชิ่ง) ไม่ค้างพื้นทึบสีดาว ใช้สีโหมดแตะเหมือนช่องอื่น (เดิมกฎ #t2c ชนะกฎโหมดแตะ จึงเห็นเป็นพื้นทึบ + วงทึบซ้อน) · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.15 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): มุมมองตำรารองพับได้ (ภาพรวม + ยามอัฐกาล) · ยามทั้งช่วงกลางวัน/กลางคืนพับได้ · แม่แบบส่วนพับได้ .fold จำสถานะ · การ์ดคู่ดาวเปลี่ยนเป็นแบบวง (เหมือนการ์ดย้ำ) ป้าย ดาว/ฐานรองรับ (เช่น ๖/๑๔) · มาตรตามกลุ่มฐานรองรับ · คู่แนวดิ่งแสดงเป็นบรรทัดประกอบ · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.14 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): เมนูกลุ่มเรื่อง ๓ คอลัมน์ · ปุ่มกลับขึ้นด้านบน · ย้ายสารบัญตำราและท้ายหน้าเข้าเมนู/ตั้งค่า · ย้ายป้ายผลรวมหลังชื่อแอปและปุ่มโหมด/ขนาดอักษรขึ้นขวาบน · ปรับการ์ดคู่ดาวแบบภาพที่ ๕ และเอา ย้ำ · ×๒ ออก · วาง Design Template มาตรฐานตัวอักษรและระยะ Blocking ทั้งแอป · คะแนน/วิเจ็ตไม่เปลี่ยน
@@ -70,7 +71,7 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.16";
+const VERSION = "3.10.17";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
 const BUILD_AT = "2026-12-01T22:40:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
@@ -2557,7 +2558,8 @@ function m1ChartPairs(R, B, curCol) {
     const ca = ch(a), cb = ch(b), bad = ca.bad || cb.bad, grp = m1BaseGrp(s, bad);
     const heavy = [...new Set([...ca.heavy.map(h => `${TH(a)} ชน${h}`), ...(a === b ? [] : cb.heavy.map(h => `${TH(b)} ชน${h}`))])];
     const rel = (a === b ? [a] : [a, b]).map(n => `เลข ${TH(n)}: ${[...new Set(ch(n).hs)].join(" ")}`).join(" · ");
-    const base = { col: c, row: tr, br, h: house, rows: [tr], a, b, s, grp, bad, heavy, rel, cur: c === curCol,
+    const aHeavy = ca.heavy.map(h => `${TH(a)} ชน${h}`), aRel = `เลข ${TH(a)}: ${[...new Set(ca.hs)].join(" ")}`, aGrp = m1BaseGrp(s, ca.bad);   // v3.10.17 การ์ดดาว/ฐานรวม
+    const base = { col: c, row: tr, br, h: house, rows: [tr], a, b, s, grp, bad, heavy, rel, cur: c === curCol, aBad: ca.bad, aHeavy, aRel, aGrp,
       cells: [{ col: c, row: tr, br, house, a, b }], sumTxt: sumText(s, bad), pbTxt: m1PlanetBase(a, s, isBadHouse(house, tr)) };
     if (a === b) {
       out.push({ ...base, yam: true, m: { pk: `${a}-${a}`, exc: false, name: `${TH(a)} ย้ำ ${TH(a)}`, nick: P[a] ? `ดาว${P[a].n}` : "", refs: ["M3-TR-005", "M3-HJ-003"] },
@@ -3154,21 +3156,27 @@ function dashboardHTML(snap) {
   // v3.10.6 การ์ดคู่ดาว (ดาวสองดวง: ป้ายเศษส่วน + ขอบสี) · การ์ดย้ำ (ดาวดวงเดียวถูกขยาย: วงซ้อน + มาตรขยายผล)
   const s9PosE = e => `หลัก ${TH(e.col + 1)} · ${KB_ROW_TH[e.row]} ↔ ${KB_ROW_TH[e.br]} · ${e.h}`;
   const s9Sup = e => `<div class="psup"><b>ฐานรองรับ ${esc(sumName(e.s))} ${TH(e.s)}</b> · ${esc(sumWhat(e.s))} (${esc(M1_GRP_TH[e.grp])})</div>${e.heavy.length ? `<div class="psup"><b>ชนเสีย</b> · ${esc(e.heavy.join(" "))}</div>` : ""}${e.pbTxt ? `<div class="psup"><b>ดาว × ฐาน</b> · ${esc(e.pbTxt.replace(/\s*\[[^\]]*\]/g, ""))}</div>` : ""}<details class="pmore"><summary>เรือนที่เลขไปปรากฏ</summary><div class="psup">${esc(e.rel)}</div></details>`;
-  const s9EntH = e => { e.m.refs.forEach(refTag);
+  // v3.10.17 (ผู้ใช้สั่ง · เลือกจาก mockup) คู่ดาว ๒ การ์ด: (ก) ดาว/ฐานรวม แบบป้ายเศษส่วน · (ข) คู่แนวดิ่งฐาน ๕–๗ / ย้ำ แบบวงซ้อน
+  const s9BaseCard = e => { const g = e.aBad ? "bad" : e.aGrp, tn = g, tag = { good: "ทางดี", mid: "กลาง", bad: "ต้องระวัง" }[g];
     const cur = e.cur ? `<span class="pcur">● หลักปัจจุบัน</span>` : "";
-    if (e.yam) { const tn = e.grp === "good" ? "good" : e.grp === "bad" ? "bad" : "mid", pos = { bad: 12, mid: 50, good: 88 }[e.grp];
-      return `<div class="ym ${tn}${e.p.bad ? " chon" : ""}"><div class="yh"><div class="orb">${TH(e.a)}</div><div class="yt"><div class="ptl">ดาว${esc(P[e.a].n)} ย้ำตัวเอง</div><div class="pps">${esc(s9PosE(e))}${cur}</div></div></div>
-        <div class="amp"><div class="ampl"><span>ไม่ดี</span><span>ปานกลาง</span><span>ดี</span></div><div class="ampt"><span class="ampm" style="left:${pos}%"></span></div><div class="ampx">ฐานรองรับ <b>${TH(e.s)} ${esc(sumName(e.s))} · ${esc(M1_GRP_TH[e.grp])}</b> → ผลออกทางนี้ <b>ชัดเป็น ๒ เท่า</b>${e.p.bad ? " · ชนเสีย" : ""}</div></div>
-        <div class="pmain">${e.p.bad ? "⚠ " : ""}ผลตามฐานรองรับ (${esc(M1_GRP_TH[e.grp])}) ให้คุณหรือโทษเรื่องนี้ชัดเจนเป็น ๒ เท่า${e.p.bad ? " · ตัวชนเสียมีแต่เรื่องเสีย" : ""}</div>${s9Sup(e)}</div>`; }
-    const tn = e.m.exc ? "mid" : e.p.bad || e.kind === "enemy" ? "bad" : e.kind === "good" ? "good" : "mid";
-    const tag = e.m.exc ? "ข้อยกเว้น" : tn === "bad" ? "ต้องระวัง" : tn === "good" ? "ทางดี" : "กลาง";
-    // v3.10.15 (ผู้ใช้สั่ง) คู่ดาว = ดาวในเรือนของเรื่อง / ฐานรองรับ (ฐาน ๔) เช่น ๖/๑๔ · แบบวงเดียวกับการ์ดย้ำ · มาตรตามกลุ่มฐานรองรับ · คู่แนวดิ่ง (ฐาน ๕–๗) เป็นบรรทัดประกอบ
-    const pos = { bad: 12, mid: 50, good: 88 }[e.grp];
     const pb = (e.pbTxt || "").replace(/\s*\[[^\]]*\]/g, ""), pbM = pb.replace(new RegExp("^" + P[e.a].n + "บน[^:]*:\\s*"), "");
-    const vp = `<div class="psup"><b>คู่แนวดิ่ง ${TH(e.a)} × ${TH(e.b)}</b> · ${esc(P[e.a].n)} × ${esc(P[e.b].n)} · ${esc(e.m.name)} (${esc(KB_ROW_TH[e.row])} ↔ ${esc(KB_ROW_TH[e.br])}) – ${e.p.bad ? "⚠ " : ""}${esc(e.p.text)}</div>${e.m.nick && !/ภาพของคู่/.test(e.p.text) ? `<div class="psup">${esc(e.m.nick)}</div>` : ""}`;
-    return `<div class="ym pcd ${tn}${e.p.bad ? " chon" : ""}"><div class="yh"><div class="orb fro"><span>${TH(e.a)}</span><i></i><span>${TH(e.s)}</span></div><div class="yt"><div class="ptl">${esc(P[e.a].n)} ${TH(e.a)} บนฐาน${esc(sumName(e.s))} ${TH(e.s)}</div><div class="pps">หลัก ${TH(e.col + 1)} · ${esc(KB_ROW_TH[e.row])} · ${esc(e.h)}${cur}</div></div><span class="ptag">${tag}</span></div>
-      <div class="amp"><div class="ampl"><span>ไม่ดี</span><span>ปานกลาง</span><span>ดี</span></div><div class="ampt"><span class="ampm" style="left:${pos}%"></span></div><div class="ampx">ฐานรองรับ <b>${TH(e.s)} ${esc(sumName(e.s))} · ${esc(M1_GRP_TH[e.grp])}</b> → ${esc(sumWhat(e.s))}${e.p.bad ? " · ชนเสีย" : ""}</div></div>
-      <div class="pmain">${esc(pbM || sumWhat(e.s))}</div>${vp}${e.heavy.length ? `<div class="psup"><b>ชนเสีย</b> · ${esc(e.heavy.join(" "))}</div>` : ""}<details class="pmore"><summary>เรือนที่เลขไปปรากฏ</summary><div class="psup">${esc(e.rel)}</div></details></div>`; };
+    return `<div class="pc pcb ${tn}"><div class="ph"><div class="fr">${TH(e.a)}<hr>${TH(e.s)}</div><div><div class="ptl">${esc(P[e.a].n)} ${TH(e.a)} บนฐาน${esc(sumName(e.s))} ${TH(e.s)}</div><div class="pps">หลัก ${TH(e.col + 1)} · ${esc(KB_ROW_TH[e.row])} ↔ ฐานรวม · ${esc(e.h)}${cur}</div></div><span class="ptag">${tag}</span></div>
+      <div class="pmain">${e.aBad ? "⚠ " : ""}${esc(pbM || sumWhat(e.s))}</div>
+      <div class="psup"><b>ฐานรองรับ ${esc(sumName(e.s))} ${TH(e.s)}</b> · ${esc(sumWhat(e.s))} (${esc(M1_GRP_TH[e.aGrp])})</div>
+      <div class="psup"><b>ชนเสีย</b> · ${e.aHeavy.length ? esc(e.aHeavy.join(" ")) : e.aBad ? `${TH(e.a)} ชนเสีย` : `${TH(e.a)} ไม่ชนเสีย`}${e.aBad ? " · ตัวชนเสียมีแต่เรื่องเสีย" : ""}</div>
+      <details class="pmore"><summary>เรือนที่เลข ${TH(e.a)} ไปปรากฏ</summary><div class="psup">${esc(e.aRel)}</div></details></div>`; };
+  const s9PairCard = e => { e.m.refs.forEach(refTag);
+    const cur = e.cur ? `<span class="pcur">● หลักปัจจุบัน</span>` : "", pos = { bad: 12, mid: 50, good: 88 }[e.grp];
+    const tn = e.yam ? (e.p.bad ? "bad" : e.grp) : e.m.exc ? "mid" : e.p.bad || e.kind === "enemy" ? "bad" : e.kind === "good" ? "good" : "mid";
+    const nm = `${esc(P[e.a].n)} (${TH(e.a)}) ${e.yam ? "ย้ำ" : "จับคู่"} ${esc(P[e.b].n)} (${TH(e.b)})${e.yam ? "" : ` <span class="vco">:</span> <span class="vty">${esc(e.m.name)}</span>`}`;
+    let txt = e.p.text, gtx = "";
+    const mg = txt.match(/\s·\s(ฐานดี|ฐานปานกลาง|ฐานไม่ดี): ([^·]+)/); if (mg && !e.yam) { gtx = mg[2].trim(); txt = txt.replace(mg[0], " ").replace(/\s+·/g, " ·").replace(/\s{2,}/g, " ").trim(); }
+    const ax = e.yam ? `ผลออกทางนี้ <b>ชัดเป็น ๒ เท่า</b>` : gtx ? esc(gtx) : "";
+    const main = e.yam ? `ผลตามฐานรองรับ (${M1_GRP_TH[e.grp]}) ให้คุณหรือโทษเรื่องนี้ชัดเจนเป็น ๒ เท่า${e.p.bad ? " · ตัวชนเสียมีแต่เรื่องเสีย" : ""}` : txt;
+    return `<div class="ym vp ${tn}${e.p.bad ? " chon" : ""}"><div class="yh"><div class="vorb"><span class="s">${TH(e.a)}</span><span class="b">${TH(e.b)}</span></div><div class="yt"><div class="ptl vtl">${nm}</div><div class="pps">${esc(s9PosE(e))}${cur}</div></div></div>
+      <div class="amp"><div class="ampl"><span>ไม่ดี</span><span>ปานกลาง</span><span>ดี</span></div><div class="ampt"><span class="ampm amg-${e.grp}" style="left:${pos}%"></span></div><div class="ampx">ฐานรองรับ <b class="amg-${e.grp}">${TH(e.s)} ${esc(sumName(e.s))} · ${esc(M1_GRP_TH[e.grp])}</b>${ax ? ` → ${ax}` : ""}${e.p.bad ? " · ชนเสีย" : ""}</div></div>
+      <div class="pmain">${e.p.bad ? "⚠ " : ""}${esc(main)}</div>${e.m.nick && !e.yam && !/ภาพของคู่/.test(e.p.text) ? `<div class="psup">${esc(e.m.nick)}</div>` : ""}${e.heavy.length ? `<div class="psup"><b>ชนเสีย</b> · ${esc(e.heavy.join(" "))}</div>` : ""}<details class="pmore"><summary>เรือนที่เลข ${e.yam ? TH(e.a) : `${TH(e.a)} ${TH(e.b)}`} ไปปรากฏ</summary><div class="psup">${esc(e.rel)}</div></details></div>`; };
+  const s9EntH = e => s9BaseCard(e) + s9PairCard(e);
   const s9TpEnts = tp => S9_ENT.filter(e => s9TopicsOf(e).includes(tp));
   const s9TopicCnt = tp => { const L = s9TpEnts(tp); return L.length ? ` <span class="nb s9tc">📗 ${TH(L.length)}${L.some(e => e.p.bad) ? " ⚠" : ""}</span>` : ""; };
   const s9TopicBlock = tp => { const L = s9TpEnts(tp); return L.length ? `<div class="kbox s9tq"><div class="nxh">📗 คู่ดาวในเรือนของเรื่อง · ตำราหลัก <span class="nb">ไม่คิดคะแนน</span></div>${L.map(s9EntH).join("")}</div>` : ""; };   // v3.10.1: ซ้ำตำราหลัก → main · ขัดแย้ง/เพิ่มเติม → sec
@@ -3854,6 +3862,15 @@ body.fs2{--fs:1.2;--num:25px;--circ:34px;--nm:10.5px}
 .bkrow .bhg .bhl{font-size:11px;display:flex;align-items:center;justify-content:center;padding:0 2px}
 .bkrow .bhg .bhc{height:auto;font-size:15px}
 .bkrow .bhg .bhc b{min-width:26px;height:26px;line-height:26px}
+/* v3.10.17 คู่ดาว ๒ การ์ด: ดาว/ฐานรวม (.pc.pcb) · คู่แนวดิ่ง/ย้ำ (.ym.vp วงซ้อนส้ม) */
+.ym.vp{--ring:color-mix(in srgb,var(--yc) 50%,#e08a2e)}
+.vorb{flex:none;position:relative;width:52px;height:52px;margin:6px;border-radius:50%;background:var(--card);color:var(--yc);box-shadow:0 0 0 2.5px var(--ring),0 0 0 5.5px var(--card),0 0 0 8px var(--ring)}
+.vorb .s{position:absolute;top:5px;left:50%;transform:translateX(-62%);font-size:var(--t5);font-weight:700;line-height:1}
+.vorb .b{position:absolute;left:50%;top:57%;transform:translate(-50%,-50%);font-size:calc(var(--t1)*1.3);font-weight:900;line-height:1}
+.vtl{font-weight:600}.vtl .vty{color:var(--yc);font-weight:800}.vtl .vco{font-weight:900;margin:0 1px}
+.ampm.amg-good{background:var(--good)}.ampm.amg-mid{background:var(--mid)}.ampm.amg-bad{background:var(--bad)}
+.ampx b.amg-good{color:var(--good)}.ampx b.amg-mid{color:var(--mid)}.ampx b.amg-bad{color:var(--bad)}
+.pc.pcb+.ym.vp{margin-top:6px}
 /* ===== v3.10.15 แม่แบบส่วนพับได้ (.fold) · ใช้กับทุกกล่อง/การ์ดที่พับได้ ===== */
 details.fold>summary{list-style:none;display:flex;align-items:center;gap:var(--g-sm);cursor:pointer;-webkit-user-select:none;user-select:none}
 details.fold>summary::-webkit-details-marker{display:none}
