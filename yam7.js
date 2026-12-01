@@ -9,6 +9,7 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
+// • v3.10.1 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): กล่องตรวจผัง ๙ ฐาน เทียบตำราหลักรายคู่ – ข้อที่ซ้ำ/ยืนยันตำราหลัก แสดงข้อความตำราหลักบรรทัดเดียว · ข้อที่ขัดแย้ง (เช่น ๑-๖ คู่สมพล) แสดงเป็นมุมมองตำรารอง C พร้อมข้อความตำราหลักเทียบ · ข้อ B คงในกล่อง 📗 · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.0 (อัปเดตล่าสุด ๒๘ พ.ย. ๒๕๖๙ เวลา ๑๖:๐๐ น. · ผสานองค์ความรู้จับยามจาก Satta7 v5.2.3 · คะแนนและวิเจ็ตไม่เปลี่ยน · คงผัง/ตารางและฟังก์ชันแตะเลขเดิมครบทั้ง ๔ แท็บ) – (๑) เพิ่มแถบฤกษ์ย่อย ๙ ช่วงในยาม ๙๐ นาที (ช่วงละ ๑๐ นาที · S9-P4-082..092) แบบแตะดูล่วงหน้าได้ในแท็บภาพรวมและยามอัฐกาล + ตาราง ๑๖ ยาม/วิธีไล่ยาม (M1 น.๘๘–๑๐๐ · S9-P5-001..018) (๒) เอนจินตรวจผัง ๙ ฐานอัตโนมัติ (secondary_s9_full.tp ๙๖ ข้อ + หลักทั่วไป ๒๒ ข้อ · pair/chon/pin/chain/chain3 พร้อมพิกัดผังชัดและตัวกรอง pseg/hseg/seg/bseg) + ดาวจร×ฐานบวก ๑๓ ข้อ (transit_secondary_s9) + เกร็ด S7 คัดเฉพาะบริบทจับยาม ๔๙ ข้อ (๓) มาตรฐานแสดงผลร่วมกับ Satta7: คะแนนยึดตำราหลักทั้งหมด · ตำรารองไม่คิดคะแนน · หน้าภาพรวมใช้กล่องรวม "📗 มุมมองตำรารอง" ไม่ระบุเลขเล่ม ติดรหัส Ref ย่อท้ายข้อ + กล่องพับสารบัญอ้างอิงตำรา (ref_catalog ๘ แหล่ง)
 // • v3.9.0 (อัปเดตล่าสุด ๒๓ พ.ย. ๒๕๖๙ เวลา ๒๓:๓๒ น. · ปรับเลขรุ่นเป็น ๓.๙.๐ ตามที่ผู้ใช้สั่ง · คะแนนและวิเจ็ตไม่เปลี่ยน) – หน้าตา/การแสดงผลอย่างเดียว: (๑) เอาป้าย "อัตถรจนา · CSV" ออกจากบรรทัดฤกษ์พรหมประสิทธิ์/ทิศพระกาฬจร (๒) ผังตารางเลข ๗ ตัวกับผังภูมิทักษาในแถวเดียวกัน: ขยายผังภูมิทักษาและตรึงความสูงรวมสองตารางให้เท่ากัน (๓) ป้ายระวังเล็กน้อย/ระวัง/ระวังมาก อยู่บรรทัดเดียว (๔) ตารางดาวเดิน น.๒๑๐ เต็มความกว้างหน้า (๕) เลขทุกจุดในหน้าแอป เมนู และข้อความเต็มเป็นเลขไทย รวมเวลา ตัวนับถอยหลัง และตัวเลขในตารางเลข ๗ ตัว (วิเจ็ตคงเดิม) (๗) เครดิต "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)" ในหน้าเกี่ยวกับ/เมนู + meta author + คีย์ credit ในผลบันทึก (๖) ท้ายหน้าแสดงเลขรุ่นพร้อมวันที่เวลาที่อัปเดตล่าสุด
 // • v7.9.6: หน้าตา + ข้อมูลเสริม (คะแนนและวิเจ็ตไม่เปลี่ยน · สัตตาภิธรรมยังเป็นตำรารอง ไม่คิดคะแนน) – (๑) ผังสัตตาภิธรรมจัดตารางเลข ๗ ตัวกับผังภูมิทักษา ๓×๓ ไว้แถวเดียวกัน น.๑๘๘–๑๙๖ ๒๐๓ (ไม่เปลี่ยนสูตร) (๒) ปุ่มโหมดมืด/สว่าง (ตามระบบ · เก็บ settings.theme) ข้างปุ่มขนาดอักษร + ปรับรูปแบบปุ่มเป็นกลุ่มปุ่มกรอบบางสองชุด (๓) แก้สีซ้อนทับในตารางสัตตเลข/ยามอัฐกาล: ช่องลัคนาตัวหนังสือเข้มบนพื้นเข้ม · ช่องวงเลขดาวเจ้ายามและช่องเลือกเรื่อง/แตะเลขที่พื้นโปร่งมืดกว่าช่องปกติ (๔) แสดงฤกษ์พรหมประสิทธิ์และทิศพระกาฬจรจากตาราง CSV ในตัว (๑ ม.ค. ค.ศ. ๑๙๓๗ – ๓๑ ธ.ค. ค.ศ. ๒๐๕๗) เมื่อไม่ได้เลือกปฏิทิน · ป้าย "อัตถรจนา" · เฉพาะหน้าแอป วิเจ็ตไม่แสดง
@@ -54,10 +55,10 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.0";
+const VERSION = "3.10.1";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
-const BUILD_AT = "2026-11-28T16:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
+const BUILD_AT = "2026-12-01T12:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
 const APP = "สัตตเลขลักษณากาล";
 
 // ================= ตั้งค่า =================
@@ -2414,6 +2415,39 @@ function kbCellsOf(R, B, row, house) {
   const c = hArr.indexOf(house);
   return c >= 0 ? [{ row, col: c, house, n: arr[c] }] : [];
 }
+// v3.10.1 (ผู้ใช้สั่ง): เทียบคู่ดาวตำรารอง S9 กับตำราหลัก (PAIRS · PAIR_BLOG · PAIR_COND) รายคู่
+// same = ซ้ำ/ยืนยันตำราหลัก → แสดงข้อความตำราหลักบรรทัดเดียว · diff = ขัดแย้ง → มุมมองตำรารอง (C) · ไม่อยู่ในตาราง = B เพิ่มเติม คงในกล่อง 📗
+const S9_MAIN_CMP = {
+  "S9-P3-001": { "1-5": "same", "2-4": "same", "3-6": "same" },
+  "S9-P3-002": { "1-7": "same", "2-5": "same", "4-6": "same" },
+  "S9-P3-003": { "1-6": "diff", "3-5": "same", "4-7": "same" },
+  "S9-P3-004": { "1-3": "same", "2-5": "same", "6-7": "same" },
+  "S9-P3-005": { "1-2": "same", "1-4": "same", "3-4": "same", "4-5": "same", "5-6": "same", "5-7": "same" }
+};
+const s9MainTxt = pk => { const [a, b] = pk.split("-").map(Number); const k = pairKey(a, b);
+  const ty = PAIRS.filter(p => p.list.some(([x, y]) => (x === a && y === b) || (x === b && y === a)));
+  return PAIR_BLOG[k] || (ty.length ? `${ty.map(p => p.type).join("/")} ${ty[0].mean}` : "ไม่เป็นคู่พิเศษ"); };
+const s9SegTxt = (pk, seg) => { const s = String(seg || "").trim(), lab = pk.replace("-", "–");
+  return !s || s === lab ? "" : s.replace(new RegExp("^" + lab + "\\s*·\\s*"), ""); };
+function s9SplitHits(hits) {
+  const main = [], sec = [];
+  for (const h of hits) {
+    if (h.t !== "pair" || !h.pairs) { sec.push(h); continue; }
+    const cmp = S9_MAIN_CMP[h.id] || {}, keep = { add: [], diff: [] };
+    for (const pr of h.pairs) {
+      const st = cmp[pr.pk];
+      if (st === "same") main.push({ pk: pr.pk, coords: pr.coords, text: s9MainTxt(pr.pk), from: h.id });
+      else keep[st === "diff" ? "diff" : "add"].push(pr);
+    }
+    for (const pr of keep.diff) sec.push({ ...h, l: "C", coords: pr.coords.slice(0, 3), pairs: [pr],
+      text: `คู่ ${pr.pk}: ${s9SegTxt(pr.pk, pr.seg) || h.n}`, mainTxt: s9MainTxt(pr.pk) });
+    if (keep.add.length) sec.push({ ...h, l: h.l === "A✓" ? "B" : h.l, coords: keep.add.flatMap(p => p.coords).slice(0, 3), pairs: keep.add,
+      text: keep.add.map(p => `คู่ ${p.pk}: ${s9SegTxt(p.pk, p.seg) || h.n}`).join(" · ") });
+  }
+  const seen = new Set(), mainU = main.filter(m => !seen.has(m.pk) && seen.add(m.pk));
+  sec.sort((a, b) => (a.l === "C" ? 0 : 1) - (b.l === "C" ? 0 : 1));
+  return { main: mainU, sec };
+}
 function evalS9Chart(R, B) {
   const hits = [], general = [];
   const topRows = ["day", "month", "year"], botRows = ["b5", "b6", "b7"];
@@ -2457,10 +2491,12 @@ function evalS9Chart(R, B) {
       general.push({ id: rule.id, l: ent.l, n: ent.n, tg: rule.tg || "self", text: ent.t });
       continue;
     }
-    let coords = [], texts = [];
+    let coords = [], texts = [], pairs = null;
     if (rule.t === "pair" && rule.pr) {
+      pairs = [];
       for (const pk of rule.pr) {
         if (pairSet.has(pk)) {
+          pairs.push({ pk, coords: pairSet.get(pk).slice(), seg: (rule.pseg && rule.pseg[pk]) || "" });
           coords.push(...pairSet.get(pk));
           if (rule.pseg && rule.pseg[pk]) texts.push(`คู่ ${pk}: ${rule.pseg[pk]}`);
         }
@@ -2536,7 +2572,8 @@ function evalS9Chart(R, B) {
         id: rule.id, t: rule.t, l: ent.l, n: ent.n, tg: rule.tg || "self",
         coords: coords.slice(0, 3),
         text: texts.length ? texts.join(" · ") : ent.t,
-        filtered: texts.length > 0
+        filtered: texts.length > 0,
+        pairs
       });
     }
   }
@@ -2805,6 +2842,7 @@ function dashboardHTML(snap) {
   // v3.10.0 ตำรารองบริบทจับยาม (ไม่คิดคะแนน · คงผัง/ตารางเดิมครบทุกแท็บ)
   const SUB9 = subYam9(ch, when, yamStart);
   const S9_T2 = evalS9Chart(t2.rows, B59);
+  const S9_SP = s9SplitHits(S9_T2.hits);   // v3.10.1: ซ้ำตำราหลัก → main · ขัดแย้ง/เพิ่มเติม → sec
   const S9_TR = evalS9Transit(ch, ch.rows);
   const SUB9_JS = JSON.stringify(SUB9.slots.map(s => ({
     no: TH(s.no), name: s.name, time: s.time, desc: s.desc, id: s.id, now: s.now
@@ -2816,7 +2854,7 @@ function dashboardHTML(snap) {
   const ovSecItems = [
     `<div class="kitem"><span class="kcoord">ฤกษ์ย่อยช่วงที่ ${TH(SUB9.cur.no)} · ${esc(SUB9.cur.name)} (${esc(SUB9.cur.time)} น.)</span> ${lvlTag(SUB9.cur.l)}<div class="ktxt">${esc(SUB9.cur.desc)} ${refTag(SUB9.cur.id)}</div></div>`,
     ...S9_TR.map(x => `<div class="kitem"><span class="kcoord">${esc(x.coord)}</span> ${lvlTag(x.l)}<div class="ktxt">${esc(x.t)} ${refTag(x.id)}</div></div>`),
-    ...S9_T2.hits.slice(0, 3).map(h => `<div class="kitem"><span class="kcoord">${esc(h.coords[0])}</span> ${lvlTag(h.l)}<div class="ktxt">${esc(h.text)} ${refTag(h.id)}</div></div>`),
+    ...S9_SP.sec.slice(0, 3).map(h => `<div class="kitem"><span class="kcoord">${esc(h.coords[0])}</span> ${lvlTag(h.l)}<div class="ktxt">${esc(h.text)} ${refTag(h.id)}</div>${h.mainTxt ? `<div class="kmain">ตำราหลัก: ${esc(h.mainTxt)} ${refTag("M1")}</div>` : ""}</div>`),
     ...(S6O.line ? [`<div class="kitem"><span class="kcoord">สัตตาภิธรรม (วัน/ยามใหญ่)</span><div class="ktxt">${esc(S6O.line)} ${refTag("S6-YX-002")}</div></div>`] : [])
   ].join("");
   const ovSecBox = `<div class="kbox"><div class="nxh">📗 มุมมองตำรารอง <span class="nb">ไม่คิดคะแนน</span></div>${ovSecItems}${refCatalogBox()}</div>`;
@@ -2828,10 +2866,13 @@ function dashboardHTML(snap) {
   const s7HTML = Object.entries(s7Groups).map(([gk, arr]) =>
     `<div class="ks7g"><div class="ks7h">${esc(KB_S7_GRP[gk] || gk)} (${TH(arr.length)})</div>${arr.map(x => `<div class="ks7i"><b>${esc(x.n)}:</b> ${esc(x.t)} ${refTag(x.id)}</div>`).join("")}</div>`
   ).join("");
+  const s9Item = (h, tg) => `<div class="kitem"><div class="kch">${h.coords.map(c => `<span class="kcoord">${esc(c)}</span>`).join(" ")} ${lvlTag(h.l)}${tg ? ` <span class="ktgp">${esc(KB_TG_TH[h.tg] || h.tg)}</span>` : ""}</div><div class="ktxt"><b>${esc(h.n)}:</b> ${esc(h.text)} ${refTag(h.id)}</div>${h.mainTxt ? `<div class="kmain">ตำราหลัก: ${esc(h.mainTxt)} ${refTag("M1")}</div>` : ""}</div>`;
+  const s9MainBox = S9_SP.main.length ? `<div class="ksubh">คู่ดาวที่ตรงตำราหลัก (${TH(S9_SP.main.length)} คู่ · แสดงข้อความตำราหลัก)</div>${S9_SP.main.map(m => `<div class="kitem kmi"><span class="kcoord">คู่ ${esc(m.pk)}</span> <i class="ktg ka">ตำราหลัก</i> <span class="kmc">${esc(m.coords.map(c => c.split(" · คู่ ")[0]).join(" ; "))}</span><div class="ktxt">${esc(m.text)} ${refTag("M1")}</div></div>`).join("")}` : "";
   const s9ChartCard = `<div class="card mn"><div class="h">📗 มุมมองตำรารอง · ตรวจผัง ๙ ฐานอัตโนมัติ <span class="nb">ไม่คิดคะแนน</span></div>
-    <div class="sub" style="margin-bottom:6px">ตรวจจากผังตารางสัตตเลขปริเฉทปัจจุบัน พบ <b>${TH(S9_T2.hits.length)}</b> จุดที่ตรงเงื่อนไข (กรองข้อความเฉพาะจุดที่เกิดจริง)</div>
-    ${S9_T2.hits.length ? S9_T2.hits.slice(0, 12).map(h => `<div class="kitem"><div class="kch">${h.coords.map(c => `<span class="kcoord">${esc(c)}</span>`).join(" ")} ${lvlTag(h.l)} <span class="ktgp">${esc(KB_TG_TH[h.tg] || h.tg)}</span></div><div class="ktxt"><b>${esc(h.n)}:</b> ${esc(h.text)} ${refTag(h.id)}</div></div>`).join("") : `<div class="sub">ไม่พบจุดเงื่อนไขพิเศษเพิ่มเติมในผังนี้</div>`}
-    ${S9_T2.hits.length > 12 ? `<details class="akd"><summary>ดูจุดที่ตรวจพบเพิ่มเติมอีก ${TH(S9_T2.hits.length - 12)} ข้อ</summary>${S9_T2.hits.slice(12).map(h => `<div class="kitem"><div class="kch">${h.coords.map(c => `<span class="kcoord">${esc(c)}</span>`).join(" ")} ${lvlTag(h.l)}</div><div class="ktxt"><b>${esc(h.n)}:</b> ${esc(h.text)} ${refTag(h.id)}</div></div>`).join("")}</details>` : ""}
+    <div class="sub" style="margin-bottom:6px">ตรวจจากผังตารางสัตตเลขปริเฉทปัจจุบัน เข้าเงื่อนไข <b>${TH(S9_T2.hits.length)}</b> ข้อ · ข้อที่ตรงตำราหลักแสดงข้อความตำราหลักบรรทัดเดียว · ข้อที่ขัดแย้ง (C) และเพิ่มเติม (B) แสดงเป็นมุมมองตำรารอง</div>
+    ${s9MainBox}
+    ${S9_SP.sec.length ? `<div class="ksubh">มุมมองตำรารอง (${TH(S9_SP.sec.length)} ข้อ)</div>${S9_SP.sec.slice(0, 12).map(h => s9Item(h, true)).join("")}` : `<div class="sub">ไม่พบมุมมองตำรารองเพิ่มเติมในผังนี้</div>`}
+    ${S9_SP.sec.length > 12 ? `<details class="akd"><summary>ดูมุมมองตำรารองเพิ่มเติมอีก ${TH(S9_SP.sec.length - 12)} ข้อ</summary>${S9_SP.sec.slice(12).map(h => s9Item(h, false)).join("")}</details>` : ""}
     <details class="akd"><summary>หลักการอ่านทั่วไป (${TH(S9_T2.general.length)} ข้อ · พับแยกไม่ปนผลตรวจผัง)</summary>${S9_T2.general.map(g => `<div class="ks7i"><b>${esc(g.n)}:</b> ${esc(g.text)} ${refTag(g.id)}</div>`).join("")}</details>
     <details class="akd"><summary>เกร็ดเฉพาะเรื่องคัดบริบทจับยาม (${TH(Object.keys(KB_V310.s7).length)} ข้อ)</summary>${s7HTML}</details>
     ${refCatalogBox()}
@@ -3408,6 +3449,8 @@ body.fs2{--fs:1.2;--num:25px;--circ:34px;--nm:10.5px}
 .krefbox{margin-top:6px}
 .krefl{margin:5px 0 0;padding-left:16px;font-size:calc(11.5px*var(--fs));line-height:1.5}
 .krefl li{margin:2px 0}
+.kmain{margin-top:3px;font-size:calc(11.5px*var(--fs));color:var(--sub)}
+.kmc{font-size:calc(10.5px*var(--fs));color:var(--sub)}
 .ksubh{font-size:calc(12px*var(--fs));font-weight:700;color:var(--sub);margin:10px 0 4px}
 .ks7g{margin:6px 0}
 .ks7h{font-size:calc(11.5px*var(--fs));font-weight:700;color:var(--gold);margin-bottom:3px}
