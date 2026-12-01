@@ -9,7 +9,8 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
-// • v3.10.7 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): รวม “จับยามเฉพาะเรื่อง” กับ “ตรวจผัง ๙ ฐาน” เป็นการ์ดเดียวแบบ Satta7 (ระดับ ดี–ร้าย + ปุ่มกรองหมวด) · ตำรารองจัดเข้าเรื่องตามหลัก secTopicOf ของ Satta7 ที่เหลือ = คำอ่านข้ามหมวด · เพิ่มวิชาเสริม ๓ ตัว (ยามวิเศษ · ยามตัดสินดวง · ไส้เทียนใช้ผังสัตตเลขปริเฉท + เลขตั้งสุ่ม) · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.8 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): จับยามเฉพาะเรื่องจัดตามหมวดแบบ Satta7 (ความรัก ๒ · การงาน ๖ · การเงิน ๓ · ครอบครัว ๘ · สุขภาพ ๓ · อื่นๆ ๖) · แตะหมวด → เรื่องย่อย → คลี่ทุกส่วนของเรื่อง (details เปิดหมด) · ระดับดี–ร้ายย้ายเป็นป้ายและควรทำ ✎ ในแต่ละเรื่อง · คำอ่านข้ามหมวดอยู่ท้ายหมวดอื่นๆ · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.7 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): รวม “จับยามเฉพาะเรื่อง” กับ “ตรวจผัง ๙ ฐาน” เป็นการ์ดเดียวแบบ Satta7 (ระดับ ดี–ร้าย + ปุ่มกรองหมวด) · ตำรารองจัดเข้าเรื่องตามหลัก secTopicOf ของ Satta7 ที่เหลือ = คำอ่านข้ามหมวด · เพิ่มวิชาเสริม ๓ ตัว (ยามวิเศษ · ยามตัดสินดวง · ไส้เทียนใช้ผังสัตตเลขปริเฉท + เลขตั้งสุ่ม) · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.6 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): ปรับดีไซน์ – รหัสอ้างอิงย้ายไป "สารบัญอ้างอิงตำรา" (รวมรหัสที่ใช้ในหน้านี้) · การ์ดคู่ดาวแบบเศษส่วน+ขอบสี · การ์ด “ย้ำ” วงซ้อน+มาตรขยายผล · "เพราะ" พับได้ · ขนาดตัวอักษร ๕ ชั้นทุกแท็บ · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.5 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง · คะแนนเปลี่ยน): ดาว × ฐานบวกครบตามตำราหลัก ภาค ๑ (M1-PB ๕๓ คู่ น.๖๕–๖๗) – เพิ่มฐานเล็ก ๓ อังคาร ๔ พุธ ๕ พฤหัสบดี ๗ เสาร์ เป็นเจ้าของฐาน (คู่ธาตุ/สมพล/มิตร/ศัตรูบนฐานเล็กคิดคะแนนแล้ว) · บรรทัดดาว×ฐานรองรับในกล่องคู่ดาว · สร้าง score_baseline ใหม่
 // • v3.10.4 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): คู่ดาวตำราหลักจับคู่แนวดิ่งตามภาค ๓ (M3-TR-005) ฐาน ๑↔๕ · ๒↔๖ · ๓↔๗ ครบ ๒๑ คู่ + ฐานรองรับ (ฐาน ๔ · กลุ่มดี/กลาง/ไม่ดี M3-HJ-003) + ชนเสีย (เลขไปตกเรือนเสียมาก) + เลขซ้ำ = “ย้ำ” ผลชัด ๒ เท่า · ไม่คิดคะแนน คะแนน/วิเจ็ตเดิมไม่เปลี่ยน
@@ -61,7 +62,7 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.7";
+const VERSION = "3.10.8";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
 const BUILD_AT = "2026-12-01T21:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
@@ -3152,13 +3153,14 @@ function dashboardHTML(snap) {
       ${L.length ? `<div class="secl">ตรวจผังเข้าเงื่อนไข ${TH(L.length)} ข้อ</div>${L.map(secItemH).join("")}` : ""}
       ${G.length ? `<details class="akd"><summary>หลักอ่านของเรื่องนี้ (${TH(G.length)} ข้อ)</summary>${G.map(genItemH).join("")}</details>` : ""}
       ${K.length ? `<details class="akd"><summary>เกร็ดเฉพาะเรื่อง (${TH(K.length)} ข้อ · ความรู้ประกอบ ไม่ได้ตรวจกับผัง)</summary>${K.map(s7ItemH).join("")}</details>` : ""}</div>`; };
-  const TCAT = { love: ["ความรัก คู่ครอง", "หุ้นส่วน คู่สัญญา", "เสน่ห์ การเอาใจคน", "ศิลปะ ความรัก สมบัติ"],
-    work: ["งาน อาชีพ", "ชื่อเสียง ตำแหน่ง", "ยศ อำนาจ", "เจรจา ไหวพริบ", "ความกล้า แข่งขัน", "ปัญญา การเรียน", "ลูกน้อง บริวารชาย", "ลูกน้อง บริวารหญิง"],
-    money: ["เงิน ทรัพย์", "ที่ดิน อสังหา", "โชคลาภ ผลกำไร", "ของหาย"],
-    family: ["บิดา ผู้ใหญ่ชาย", "มารดา ผู้ใหญ่หญิง", "พี่น้อง ญาติ", "บุตร เด็ก", "บ้าน ที่อยู่"],
+  // v3.10.8: หมวดตาม TP_CATS ของ Satta7 (ภาพผู้ใช้ ๒ ๖ ๓ ๘ ๓ ๖) · ชื่อเรื่องของ Yam7
+  const TCAT = { love: ["ความรัก คู่ครอง", "หุ้นส่วน คู่สัญญา"],
+    work: ["งาน อาชีพ", "ชื่อเสียง ตำแหน่ง", "ปัญญา การเรียน", "ยศ อำนาจ", "เจรจา ไหวพริบ", "ความกล้า แข่งขัน"],
+    money: ["เงิน ทรัพย์", "ที่ดิน อสังหา", "โชคลาภ ผลกำไร"],
+    family: ["บิดา ผู้ใหญ่ชาย", "มารดา ผู้ใหญ่หญิง", "พี่น้อง ญาติ", "บุตร เด็ก", "บ้าน ที่อยู่", "เพื่อน", "ลูกน้อง บริวารชาย", "ลูกน้อง บริวารหญิง"],
     health: ["สุขภาพ เจ็บป่วย", "ป่วยหนัก สูญเสีย อุบัติเหตุ", "อุปสรรค ศัตรู คดี หนี้"],
-    other: ["เพื่อน", "ข่าว การติดต่อ", "เดินทาง ยานพาหนะ", "ความอดทน ความกังวล"] };
-  const TCAT_TH = { all: "ทั้งหมด", love: "💞 ความรัก", work: "💼 การงาน", money: "💰 การเงิน", family: "👪 ครอบครัว", health: "🩺 สุขภาพ", other: "✦ อื่นๆ" };
+    other: ["เดินทาง ยานพาหนะ", "เสน่ห์ การเอาใจคน", "ศิลปะ ความรัก สมบัติ", "ความอดทน ความกังวล", "ข่าว การติดต่อ", "ของหาย"] };
+  const TCAT_TH = { all: "ทั้งหมด", love: "💞 ความรัก", work: "💼 การงาน", money: "💰 การเงิน", family: "🏠 ครอบครัว", health: "🩺 สุขภาพ", other: "✦ อื่นๆ" };
   const catOf = k => Object.keys(TCAT).find(c => TCAT[c].includes(k)) || "other";
   const grpOfK = k => (TOPIC_GRP.find(g => g.ks.includes(k)) || { n: "" }).n;
   // วิชาเสริม ๓ ตัว (น.๔๒๐–๔๓๓) · ผังสัตตเลขปริเฉทของยามที่ถามแทนดวงกำเนิด
@@ -3201,12 +3203,15 @@ function dashboardHTML(snap) {
   // คำอ่านข้ามหมวด: คู่ดาวของตัวผู้ถาม · ข้อตำรารองที่ไม่เข้าเรื่องเดียว (แยกตามหมวดของข้อ) · หลักอ่านทั่วไป · เกร็ดทั่วไป
   const SELF_ENT = S9_ENT.filter(e => !s9TopicsOf(e).length);
   const restByTg = {}; SECR.rest.forEach(h => (restByTg[h.tg] = restByTg[h.tg] || []).push(h));
+  const openAll = h => h.replace(/<details(?![^>]*\bopen)/g, "<details open");
   const crossBox = `<div class="xcat"><div class="tqsec">📗 คำอ่านข้ามหมวด <span class="nb">ไม่เข้าเรื่องเดียว · ไม่คิดคะแนน</span></div>
     <div class="ksubh">คู่ดาวตามตำราหลัก ภาค ๓ · แนวดิ่ง ฐาน ๑↔๕ · ๒↔๖ · ๓↔๗ · ฐานรองรับ = ฐาน ๔ · เลขซ้ำ = ย้ำ · คู่ในเรือนของเรื่องอยู่ในรายละเอียดเรื่องนั้นแล้ว</div>
     ${SELF_ENT.length ? `<details class="akd s9g"${SELF_ENT.some(e => e.cur) ? " open" : ""}><summary>👤 ตัวผู้ถาม · ภาพรวม (อัตตะ ตนุ หินะ มัชฌิมา) · ${TH(SELF_ENT.length)} คู่${SELF_ENT.some(e => e.p.bad) ? " ⚠" : ""}</summary>${SELF_ENT.map(s9EntH).join("")}</details>` : ""}
     ${SECR.rest.length ? `<details class="akd"><summary>ข้อสังเกตที่ไม่เข้าหมวดเดียว (${TH(SECR.rest.length)} ข้อ)</summary>${Object.entries(restByTg).map(([tg, L]) => `<div class="secl">${esc(KB_TG_TH[tg] || tg)}</div>${L.map(secItemH).join("")}`).join("")}</details>` : ""}
     <details class="akd"><summary>หลักการอ่านทั่วไป (${TH(GEN_REST.length)} ข้อ)</summary>${GEN_REST.map(genItemH).join("")}</details>
     ${S7_REST.length ? `<details class="akd"><summary>เกร็ดทั่วไป (${TH(S7_REST.length)} ข้อ)</summary>${S7_REST.map(s7ItemH).join("")}</details>` : ""}</div>`;
+  const crossRow = `<details class="tq tqxc tc-other lv0"><summary class="tqh2"><span class="tqi">📗</span><span class="tqn">คำอ่านข้ามหมวด</span><b class="tqa lvw">ไม่คิดคะแนน</b><span class="tqc">›</span></summary>
+    <div class="tqt">ข้อที่ไม่เข้าเรื่องเดียว · คู่ดาวของตัวผู้ถาม · หลักอ่านและเกร็ดทั่วไป</div><div class="tqx">${openAll(crossBox)}</div></details>`;
   const daySeqRule = KB_V310.e["S9-P5-0" + (10 + ch.dayIdx)];
   const yamEventRule = KB_V310.e["S9-P5-018"];
   const yam16Grid = `<div class="y16g">${KB_V310.yt[ch.isNight ? 1 : 0].map((tm, i) => {
@@ -3269,10 +3274,12 @@ function dashboardHTML(snap) {
     const y = BT.y8, y8H = y ? `<div class="kv"><span>${esc(Y8_LAB[y.kind])}</span><p><i class="sd ${stCls(y.tone)} il"></i>${esc(y.txt)}${y.where ? `<br><span class="sub">ที่ให้หา: ${esc(y.where)}</span>` : ""}${y.all ? `<br><span class="sub">${esc(y.all.join(" · "))}</span>` : ""}<br><span class="sub">ดาวเจ้ายาม${esc(P[ch.yamLord].n)} ${esc(SUBN[ch.sub])} (ภาค ๒ หน้า ๓๓๖–๓๓๘)${y.tone ? ` · ${sgn(y.tone * 0.5)}` : ""}</span></p></div>` : "";
     const tkH = BT.tkr.items.slice(2).map(x => `<p><i class="sd ${stCls(x.v)}"></i><span>ทักษา ${esc(x.t)}${x.v ? ` ${sgn(x.v)}` : ""}</span></p>`).join("");
     const lk = BT.lucky.map(x => `${esc(x.r)} ${planet(x.p)} <b>${esc(x.col)}</b>${TAKSA_USE[x.r] ? ` <span class="sub">(${esc(TAKSA_USE[x.r])})</span>` : ""}`).join("<br>");
-    return `<div class="tq tc-${catOf(tp.k)}" data-i="${i}">
-    <div class="tqh" data-i="${i}"><span class="tqi">${tp.ic}</span><span class="tqn">${esc(tp.k)}${secCnt(tp)}<small class="tcat">${esc(grpOfK(tp.k))}</small></span><span class="tqd"><i class="sd ${toneCls(BT.tone)}"></i><i class="sd ${toneCls(TR.tone)}"></i></span><b class="tqa ${lv}t">${esc(s.agree.short)}</b><span class="tqc">›</span></div>
+    const v5 = s.agree.v5, lvk = v5 < 0 ? "m" + (-v5) : v5;
+    return openAll(`<div class="tq tc-${catOf(tp.k)} lv${lvk}" data-i="${i}">
+    <div class="tqh" data-i="${i}"><span class="tqi">${tp.ic}</span><span class="tqn">${esc(tp.k)}${secCnt(tp)}</span><span class="tqd"><i class="sd ${toneCls(BT.tone)}"></i><i class="sd ${toneCls(TR.tone)}"></i></span><b class="tqa lvw">${esc(VW5[v5])}</b><span class="tqc">›</span></div>
     <div class="tqt">${esc(s.say)}</div>
     <div class="tqx" style="display:none">
+      <div class="lvadv"><b>ควรทำ ✎</b>${esc(TIER_ADV[v5])}${isTypeC(tp) ? `<br><small>เรื่องจากเรือนร้าย: ดี = ${esc(CT[1])} คลี่คลาย · ร้าย = ${esc(CT[-1])}</small>` : ""}</div>
       ${ansH(s)}
       ${becH(s)}
       ${s9TopicBlock(tp)}${secTopicBlock(tp)}
@@ -3289,26 +3296,25 @@ function dashboardHTML(snap) {
       </details>
       <details class="akd"><summary>ที่มาของผล · คะแนนและหน้าตำรา</summary>${whyOne(s.rows[0])}${whyOne(s.rows[1])}</details>
       <a class="tqg" href="#t2c">↑ ดูเรือนของเรื่องในตาราง${SYS.t2}</a>
-    </div></div>`; };
+    </div></div>`); };
   const PK4 = topicPicks(TT);
   const pickRow = x => `<span class="tqj ${x.s.agree.v5 > 0 ? "cg" : "cb"}" data-i="${x.i}">${x.s.tp.ic} ${esc(x.s.tp.k)}<em>${esc(x.s.agree.short)}</em></span>`;
   const pickH = `<div class="tqpk"><div class="tqpl"><span class="tqph goodt">เด่นดี</span><div class="tqch">${PK4.good.length ? PK4.good.map(pickRow).join("") : `<span class="tqno">ไม่มีในยามนี้</span>`}</div></div>
     <div class="tqpl"><span class="tqph badt">ระวัง</span><div class="tqch">${PK4.bad.length ? PK4.bad.map(pickRow).join("") : `<span class="tqno">ไม่มีในยามนี้</span>`}</div></div></div>`;
   const TIER_ADV = { 2: "ยามนี้เปิดทาง ลงมือเรื่องที่เตรียมไว้ได้", 1: "ไปได้ดี ทำต่อได้ แต่ไม่ควรเดิมพันสูง", 0: "ไม่มีแรงหนุนหรือแรงต้านชัด ทำตามแผนเดิม",
     "-1": "มีสัญญาณเตือน ตรวจทานก่อนตัดสินใจ", "-2": "เตือนชัด งดเรื่องสำคัญ เลี่ยงความเสี่ยง" };
-  const tierH = v => { const ids = TT.map((s, i) => i).filter(i => TT[i].agree.v5 === v); if (!ids.length) return "";
-    const cats = [...new Set(ids.map(i => catOf(TT[i].tp.k)))], hasC = ids.some(i => isTypeC(TT[i].tp));
-    return `<details class="lvg lv${v < 0 ? "m" + (-v) : v}${cats.map(c => " h-" + c).join("")}"${v !== 0 ? " open" : ""}><summary><span class="lvw">${esc(VW5[v])}</span><span class="lvn">${TH(ids.length)} เรื่อง</span><span class="tqc">›</span></summary>
-      <div class="lvadv"><b>ควรทำ ✎</b>${esc(TIER_ADV[v])}${hasC ? `<br><small>เรื่องจากเรือนร้าย (สุขภาพ ป่วยหนัก อุปสรรค): ดี = ${esc(CT[1])} คลี่คลาย · ร้าย = ${esc(CT[-1])}</small>` : ""}</div>${ids.map(i => tqRow(TT[i], i)).join("")}</details>`; };
+  const catH = c => { const ids = TT.map((s, i) => i).filter(i => catOf(TT[i].tp.k) === c); if (!ids.length && c !== "other") return "";
+    const g = ids.filter(i => TT[i].agree.v5 > 0).length, bd = ids.filter(i => TT[i].agree.v5 < 0).length;
+    return `<section class="tcg g-${c}"><div class="tcgh"><span>${TCAT_TH[c]}</span><em>${TH(ids.length)} เรื่อง${g ? ` · <b class="goodt">ดี ${TH(g)}</b>` : ""}${bd ? ` · <b class="badt">ระวัง ${TH(bd)}</b>` : ""}</em></div>
+      ${ids.map(i => tqRow(TT[i], i)).join("")}${c === "other" ? crossRow : ""}</section>`; };
   const nIn = TT.reduce((a, s) => a + secN(s.tp), 0);
   const topicCard = `<div class="card mn" id="tqc"><div class="h">จับยามเฉพาะเรื่อง · ${TH(TT.length)} เรื่อง <span class="hsub">ตามเรือนของเรื่อง ภาค ๑ หน้า ๑๑๓–๑๑๕</span></div>
     <div class="tqleg">จุดซ้าย ${SYS.base} · จุดขวา ${SYS.t2} · ใช้กับเรื่องของใครก็ได้</div>
     ${pickH}
-    <div class="tqnote">📗 คู่ดาวตำราหลักและตำรารองที่ตรวจผัง${T2SRC}แล้ว จัดเข้าเรื่องแล้ว ${TH(nIn)} ข้อ (ป้าย 📗 ในแต่ละเรื่อง) · ข้อที่ไม่เข้าเรื่องเดียวอยู่ใน “คำอ่านข้ามหมวด” ท้ายการ์ด</div>
+    <div class="tqnote">แตะหมวด → เลือกเรื่อง → คลี่ทุกส่วนของเรื่องนั้น · 📗 คู่ดาวตำราหลักและตำรารองจัดเข้าเรื่องแล้ว ${TH(nIn)} ข้อ · ข้อที่ไม่เข้าเรื่องเดียวอยู่ใน “คำอ่านข้ามหมวด” หมวดอื่นๆ</div>
     <div class="tpw">${Object.keys(TCAT_TH).map((c, j) => `<input type="radio" name="tpf" id="tpf-${c}" class="tpr"${j === 0 ? " checked" : ""}>`).join("")}
-      <div class="tpf">${Object.keys(TCAT_TH).map(c => `<label for="tpf-${c}">${TCAT_TH[c]}<em>${TH(c === "all" ? TT.length : TT.filter(s => catOf(s.tp.k) === c).length)}</em></label>`).join("")}</div>
-      <div class="tpl">${[2, 1, 0, -1, -2].map(tierH).join("")}</div></div>
-    ${crossBox}
+      <div class="tpf">${Object.keys(TCAT_TH).map(c => `<label for="tpf-${c}">${TCAT_TH[c]} <em>(${TH(c === "all" ? TT.length : TT.filter(s => catOf(s.tp.k) === c).length)})</em></label>`).join("")}</div>
+      <div class="tpl">${Object.keys(TCAT).map(catH).join("")}</div></div>
     ${vxBox}
     <details class="akd"><summary>วิธีอ่าน</summary><div class="akn">ใช้ได้กับเรื่องของใครก็ได้ที่ถามถึง · จุดซ้าย = ${SYS.base} (ผลหลักของยาม + ส่วนเสริมของเรื่อง ไม่พลิกผล) · จุดขวา = ${SYS.t2} (เรือนของเรื่อง ภาค ๑ หน้า ๑๑๓–๑๑๔) · แตะเรื่องเพื่อดูรายละเอียดและวงเรือนในตาราง · แตะชิปเรื่องเด่นเพื่อเปิดหมวดและเรื่องนั้น</div></details>
     ${refCatalogBox()}</div>`;
@@ -3846,7 +3852,7 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
 .tpf label{flex:none;font-size:var(--t4);padding:5px 11px;border-radius:99px;background:var(--tile);color:var(--sub);cursor:pointer;white-space:nowrap}
 .tpf label em{font-style:normal;font-size:var(--t5);opacity:.75;margin-left:4px}
 #tpf-all:checked~.tpf label[for=tpf-all],#tpf-love:checked~.tpf label[for=tpf-love],#tpf-work:checked~.tpf label[for=tpf-work],#tpf-money:checked~.tpf label[for=tpf-money],#tpf-family:checked~.tpf label[for=tpf-family],#tpf-health:checked~.tpf label[for=tpf-health],#tpf-other:checked~.tpf label[for=tpf-other]{background:var(--goldbg);color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);font-weight:700}
-#tpf-love:checked~.tpl .tq:not(.tc-love),#tpf-love:checked~.tpl .lvg:not(.h-love),#tpf-work:checked~.tpl .tq:not(.tc-work),#tpf-work:checked~.tpl .lvg:not(.h-work),#tpf-money:checked~.tpl .tq:not(.tc-money),#tpf-money:checked~.tpl .lvg:not(.h-money),#tpf-family:checked~.tpl .tq:not(.tc-family),#tpf-family:checked~.tpl .lvg:not(.h-family),#tpf-health:checked~.tpl .tq:not(.tc-health),#tpf-health:checked~.tpl .lvg:not(.h-health),#tpf-other:checked~.tpl .tq:not(.tc-other),#tpf-other:checked~.tpl .lvg:not(.h-other){display:none}
+#tpf-love:checked~.tpl .tcg:not(.g-love),#tpf-work:checked~.tpl .tcg:not(.g-work),#tpf-money:checked~.tpl .tcg:not(.g-money),#tpf-family:checked~.tpl .tcg:not(.g-family),#tpf-health:checked~.tpl .tcg:not(.g-health),#tpf-other:checked~.tpl .tcg:not(.g-other){display:none}
 .lvg{border-top:1px solid var(--line);padding:0 0 4px}
 .lvg>summary{display:flex;align-items:center;gap:10px;cursor:pointer;padding:10px 0 8px;list-style:none}.lvg>summary::-webkit-details-marker{display:none}
 .lvw{font-size:var(--t3);font-weight:800;padding:2px 12px;border-radius:99px}.lvn{flex:1;font-size:var(--t5);color:var(--sub)}.lvg[open]>summary .tqc{transform:rotate(90deg)}
@@ -3856,6 +3862,16 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
 .lvg .tq{border-left:3px solid var(--line);padding-left:10px;margin:6px 0}
 .lv2 .tq,.lv1 .tq{border-left-color:color-mix(in srgb,var(--good) 55%,transparent)}.lvm1 .tq,.lvm2 .tq{border-left-color:color-mix(in srgb,var(--bad) 55%,transparent)}
 .tcat{display:block;font-weight:500;font-size:var(--t5);color:var(--sub)}
+.tcg{margin-top:6px}.tcg+.tcg{margin-top:16px}.tcgh{display:flex;align-items:baseline;gap:8px;padding:6px 2px 4px;border-bottom:1px solid var(--line)}
+.tcgh span{font-size:var(--t3);font-weight:800;color:var(--gold)}.tcgh em{font-style:normal;font-size:var(--t5);color:var(--sub)}.tcgh b{font-weight:700}
+#tpf-all:not(:checked)~.tpl .tcgh{display:none}
+.tcg .tq{border-left:3px solid var(--line);padding-left:10px;margin:6px 0}.tcg .tq.on{margin:6px -8px 6px 0;padding-right:8px}
+.tq.lv2,.tq.lv1{border-left-color:color-mix(in srgb,var(--good) 55%,transparent)}.tq.lvm1,.tq.lvm2{border-left-color:color-mix(in srgb,var(--bad) 55%,transparent)}
+.tq.lv2 .lvw{background:color-mix(in srgb,var(--good) 26%,transparent);color:var(--good)}.tq.lv1 .lvw{background:color-mix(in srgb,var(--good) 13%,transparent);color:var(--good)}
+.tq.lv0 .lvw{background:var(--tile);color:var(--sub)}.tq.lvm1 .lvw{background:color-mix(in srgb,var(--bad) 13%,transparent);color:var(--bad)}.tq.lvm2 .lvw{background:color-mix(in srgb,var(--bad) 26%,transparent);color:var(--bad)}
+.tqa.lvw{font-size:var(--t5);font-weight:800;padding:2px 9px}
+.tqh2{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none}.tqh2::-webkit-details-marker{display:none}.tqxc[open] .tqc{transform:rotate(90deg)}
+.tqx .akd>summary{color:var(--gold)}
 .sec-in{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--tile);color:var(--tx)}
 .sech{font-size:var(--t4);font-weight:800;color:var(--gold);margin-bottom:2px}.secl{font-size:var(--t5);color:var(--sub);margin:8px 0 2px;font-weight:700}
 .xcat,.vxw{margin-top:16px;padding-top:4px;border-top:1px solid var(--line)}
@@ -4017,7 +4033,7 @@ function showTab(n){n=+n||0;if(n<0||n>3)n=0;window.YTAB=n;
   var js=document.querySelectorAll(".tqj");
   for(var k=0;k<js.length;k++)js[k].addEventListener("click",function(){
     var i=+this.getAttribute("data-i"),t=document.querySelector('.tq[data-i="'+i+'"]');if(!t)return;
-    var g=t.closest("details");if(g)g.open=true;if(curT!==i)q(".tqh",t).click();t.scrollIntoView({block:"start",behavior:"smooth"});
+    if(!t.offsetParent){var ra=document.getElementById("tpf-all");if(ra)ra.checked=true;}var g=t.closest("details");if(g)g.open=true;if(curT!==i)q(".tqh",t).click();t.scrollIntoView({block:"start",behavior:"smooth"});
   });
   var hs=document.querySelectorAll(".tqh");
   for(var k=0;k<hs.length;k++)hs[k].addEventListener("click",function(){
