@@ -9,6 +9,7 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
+// • v3.10.13 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): ปุ่มโหมดสีปุ่มเดียว (☾/☀︎) · ปุ่มขนาดอักษรปุ่มเดียว (ก วน ๓ ขนาด) · สีตารางยามวิเศษและดาวจร ณ ยามจรในสัตตเลขปริเฉท · เปลี่ยนชื่อแท็บสัตตปริเฉทและสลับยามอัฐกาลไว้หน้าสัตตาภิธรรม · แก้ไส้เทียนหาร ๒๑ แบบนับ ๑ (เลขตั้งพหุคูณ ๗) · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.12 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้เห็นด้วย): ไส้เทียนเลือกสำนวนตามรอบ ๖๓ เลข (สำนวนครบ ๓ แบบทุกบรรทัด) · “ตอนนี้” ต่อท้ายจุดหนุน/จุดที่ต้องระวังจากคำสำคัญภพ (ตัดบรรทัดคำสำคัญ) · เศษ ๐ ไม่แสดงดาว ภพ อวัยวะ และเดือนเคราะห์ · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.11 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): ไส้เทียนแสดง “ตอนนี้” + “เรื่องที่ถาม” + ควรทำ ✎ ประกอบจากระดับตามตำรา × คำสำคัญ ๒๑ ภพ (ST_KW_Y) · สำนวนเลือกตามเลขตั้ง · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.10 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): คำทำนายไส้เทียนเป็นประโยคเดียวไม่ระบุเรื่อง ✎ ผู้ถามนึกเรื่องใดก็ตอบได้ · ตัดชิปหมวด · คำตำราเจ็บไข้เป็นบรรทัดกำกับ · คะแนน/วิเจ็ตไม่เปลี่ยน
@@ -66,10 +67,10 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.12";
+const VERSION = "3.10.13";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
-const BUILD_AT = "2026-12-01T21:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
+const BUILD_AT = "2026-12-01T21:40:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
 const APP = "สัตตเลขลักษณากาล";
 
 // ================= ตั้งค่า =================
@@ -2882,7 +2883,7 @@ function saiThianY(R, B, num, m0, d0) {   // num = เลขตั้ง (จำ
   const candle = stCandleY(R), rem9 = (num % 9) || 9, landed = candle[rem9 - 1];
   const body = [...Array(7)].map((_, i) => ((landed - 1 + i) % 7) + 1), spine = [body[0], body[2], body[5]];
   const sumPower = num + spine.reduce((a, n) => a + ST_PW_Y[n], 0), rem7 = (sumPower * 3) % 7, broken = rem7 === 0, star = rem7 || 7;
-  const i0 = num % 21, ri = Math.floor(i0 / 7), row = ROW3[ri], col = R[row].indexOf(star), at = stCellY(R, B, ri * 7 + col);
+  const i0 = (num - 1) % 21, ri = Math.floor(i0 / 7), row = ROW3[ri], col = R[row].indexOf(star), at = stCellY(R, B, ri * 7 + col);
   const months = [...Array(12)].map((_, k) => ({ m: ((m0 - 1 + k) % 12) + 1, nx: m0 - 1 + k >= 12, c: stCellY(R, B, at.i + k) }));
   const days = months.filter(x => x.c.kh).map(x => ({ m: x.m, d: [...Array(7)].map((_, k) => ({ d: ((d0 - 1 + k) % 7) + 1, c: stCellY(R, B, x.c.i + k) })) }));
   return { num, candle, rem9, region: ST_REGION_Y[Math.floor((rem9 - 1) / 3)], landed, body, spine, sumPower, rem7, broken, star, row, col, at,
@@ -3062,7 +3063,7 @@ function dashboardHTML(snap) {
   const mkT2Grid = (R, B, o) => { const cl = mkT2Cell(R, B, o);
     return `<div class="t2w">${t2nums}<div class="t2t" style="height:${ty}px">${t2lines}` + T2L.map(([k, tt]) =>
     `<div class="t2row" style="top:${top[k]}px;height:${T2H[tt]}px">${[...Array(7)].map((_, i) => cl(k, i)).join("")}</div>`).join("") + `</div></div>`; };
-  const t2grid = mkT2Grid(t2.rows, B59, { hit: t2.col, yl, rk: T2.rk });
+  const t2grid = mkT2Grid(t2.rows, B59, { hit: t2.col, yl, rk: T2.rk, mk: (k, i) => (k === T2.rk && i === t2.col ? " lag" : "") });
   const TAP = {};
   ["day", "month", "year", "b8", "b9"].forEach(k => { for (let i = 0; i < 7; i++) TAP[`${k}${i}`] = tapRead(t2.rows, B59, k, i); });
   const TW = ["ร้าย", "กลาง", "ดี"];
@@ -3084,7 +3085,7 @@ function dashboardHTML(snap) {
     ${t2Head}
     ${t2grid}
     ${tkLeg}
-    <div class="leg2"><span>${lgm("ly", 4)}หลักที่อ่าน / ดาวเจ้ายามในฐาน ๕–๙</span><span id="tleg">${lgm("tsel f0", 3)}เรือนของเรื่อง: แตะเรื่องในการ์ดจับยามเฉพาะเรื่อง</span></div>
+    <div class="leg2"><span>${lgm("lag", yl)}ดาวจร ณ ยามจร (${esc({ day: "ยามต้น · แถววัน", month: "ยามกลาง · แถวเดือน", year: "ยามปลาย · แถวปี" }[T2.rk] || "")})</span><span>${lgm("ly", yl)}หลักที่อ่าน / ดาวเจ้ายามในฐาน ๕–๙</span><span id="tleg">${lgm("tsel f0", 3)}เรือนของเรื่อง: แตะเรื่องในการ์ดจับยามเฉพาะเรื่อง</span></div>
     <div class="leg2"><span>${lgm("rp", 7)}เลขที่แตะ (ทุกช่องที่มีเลขเดียวกัน)</span><span>${lgm("rp rpf", 7)}ช่องที่แตะอยู่</span><span>${lgm("rb", 4)}เลขคู่ (ชิ่งทอดเดียว · บอกขอบเขต)</span><span>แตะเลขฐาน ๑–๓ · ๘–๙ เพื่ออ่าน · แตะซ้ำเพื่อปิด</span></div>
     <div id="tapv" class="tapv" style="display:none"></div>
     ${paneGen}
@@ -3760,8 +3761,9 @@ body.fs2{--fs:1.2;--num:25px;--circ:34px;--nm:10.5px}
 .seg a{display:flex;align-items:center;justify-content:center;width:31px;height:28px;text-decoration:none;color:var(--sub);font-weight:800;line-height:1;border-left:1px solid var(--line)}
 .seg a:first-child{border-left:0}
 .seg a.on{background:var(--gold);color:var(--ongold)}
-.fsz a:nth-child(1){font-size:11px}.fsz a:nth-child(2){font-size:14px}.fsz a:nth-child(3){font-size:17px}
+.fsz a.fsi-0{font-size:11px}.fsz a.fsi-1{font-size:14px}.fsz a.fsi-2{font-size:17px}
 .thm a{font-size:16px;font-family:-apple-system,"Apple Symbols",sans-serif}
+.thm a,.fsz a{color:var(--tx)}
 /* ===== v7.8.0 แท็บ ๓ หน้า + ตารางสัตตาภิธรรม ===== */
 .ytabs{position:sticky;top:0;z-index:20;display:flex;gap:4px;margin:0 -12px 4px;padding:6px 12px 8px;background:var(--bg2);color:var(--tx);border-bottom:1px solid var(--line)}
 .ytabs a{flex:1;min-width:0;text-align:center;text-decoration:none;color:var(--sub);background:var(--tile);font-weight:800;font-size:var(--t4);line-height:1.25;padding:8px 2px;border-radius:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -3982,7 +3984,16 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
 .vxk .vx.vxin{background:transparent;padding:0;margin:0}
 .ovh{font-size:var(--t4);font-weight:800;color:var(--sub);margin:18px 2px 6px;letter-spacing:.2px}
 #ywc{margin:10px 0 8px}
+.t2t .cell.hit{background:var(--goldbg)}
+:is(#ywc,#t2c) .t2t .cell:is(.lag,.seg),:is(#ywc,#t2c) .lgm .cell:is(.lag,.seg){--p1:var(--tp1);--p2:var(--tp2);--p3:var(--tp3);--p4:var(--tp4);--p5:var(--tp5);--p6:var(--tp6);--p7:var(--tp7);--p8:var(--tp8)}
+:is(#ywc,#t2c) .t2t .cell.lag,:is(#ywc,#t2c) .lgm .cell.lag{background:var(--pc);color:var(--onpc);box-shadow:none}
+:is(#ywc,#t2c) .t2t .cell.lag small,:is(#ywc,#t2c) .lgm .cell.lag small{color:var(--onpc);opacity:.9}
 .cell.seg{outline:2px dashed var(--gold);outline-offset:-3px}
+#ywc .t2t .cell.seg,#ywc .lgm .cell.seg{background:color-mix(in srgb,var(--pc) 18%,var(--tile));outline:2px dashed var(--pc);outline-offset:-3px}
+#ywc .t2t .cell.lag.seg{background:var(--pc);color:var(--onpc);outline:2px dashed var(--onpc);outline-offset:-4px}
+#ywc .t2t .cell.ly.hit,#t2c .t2t .cell.ly.hit{background:color-mix(in srgb,var(--pc) 16%,var(--goldbg))}
+:is(#ywc,#t2c) .t2t.tapping .cell.lag:not(.rp):not(.rb){background:var(--tile);color:var(--tx);outline:none}
+:is(#ywc,#t2c) .t2t.tapping .cell.lag:not(.rp):not(.rb) small{color:var(--sub)}
 .lgm .cell.seg{outline-offset:-3px}
 .stgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:6px;row-gap:6px;margin:4px 0 4px 17px}
 .stgh{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:6px;margin:0 0 2px 17px}.stgh span{text-align:center;font-size:var(--t5);color:var(--sub)}
@@ -3996,7 +4007,7 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
 
 <div class="top"><div class="brand">${iconSVG(ch.yamNo)}<span>${APP}</span></div><div class="pill ${vS}" id="pill">${esc(S.agree.short)}</div></div>
 <div class="meta">
-  <div class="m1r"><div class="m1">${esc(dateText)} · ${hm(when)} น.${snap.source === "manual-time" ? " ✍️" : ""}</div><div class="ctl"><div class="seg thm" role="group" aria-label="โหมดสี" data-th="${TM}"><a href="yam://theme?m=light" data-m="light" class="${EFF === "light" ? "on" : ""}" aria-label="โหมดสว่าง">☀︎</a><a href="yam://theme?m=dark" data-m="dark" class="${EFF === "dark" ? "on" : ""}" aria-label="โหมดมืด">☾</a></div><div class="seg fsz" role="group" aria-label="ขนาดตัวอักษร">${[0, 1, 2].map(n => `<a href="yam://fsz?l=${n}" class="${n === FS ? "on" : ""}" aria-label="ขนาด${FS_TH[n]}">ก</a>`).join("")}</div></div></div>
+  <div class="m1r"><div class="m1">${esc(dateText)} · ${hm(when)} น.${snap.source === "manual-time" ? " ✍️" : ""}</div><div class="ctl"><div class="seg thm" role="group" aria-label="โหมดสี" data-th="${TM}"><a href="yam://theme?m=${EFF === "dark" ? "light" : "dark"}" data-m="${EFF}" aria-label="${EFF === "dark" ? "โหมดมืด · แตะเพื่อสลับเป็นโหมดสว่าง" : "โหมดสว่าง · แตะเพื่อสลับเป็นโหมดมืด"}">${EFF === "dark" ? "☾" : "☀︎"}</a></div><div class="seg fsz" role="group" aria-label="ขนาดตัวอักษร"><a href="yam://fsz?l=${(FS + 1) % 3}" class="fsi-${FS}" aria-label="ขนาด${FS_TH[FS]} · แตะเพื่อเปลี่ยนขนาด">ก</a></div></div></div>
   <div class="m2"><span class="moon">${moonEmoji(L)}</span><span>${esc(L.label || "")}</span><span>· ปี${esc(NAKSAT[ch.naksat - 1])}</span><span>· ${esc(dayTxt)}</span>${L.wanPhra ? `<span class="tag">วันพระ</span>` : ""}<span class="tag${srcWarn ? " w" : ""}">${esc(srcMap[L.source] || L.source || "")}</span></div>
   ${EXr.map(x => `<div class="m3">🌟 ฤกษ์พรหมประสิทธิ์: <b>${esc(x.text)}</b> ${"⭐".repeat(x.stars)}${x.note ? ` · ${esc(x.note)}` : ""}</div>`).join("")}
   ${EXk.map(x => `<div class="m3">${x.avoid ? "🚫" : "🧭"} ทิศพระกาฬจร: <b class="${x.avoid ? "bad" : "mid"}t">${esc(x.show)}</b>${x.note ? ` · ${esc(x.note)}` : ""}</div>`).join("")}
@@ -4005,7 +4016,7 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
   ${warn}
 </div>
 
-<nav class="ytabs" role="tablist"><a href="#" data-tab="0" class="on" role="tab">ภาพรวม</a><a href="#" data-tab="1" role="tab">สัตตเลข</a><a href="#" data-tab="2" role="tab">ยามอัฐกาล</a><a href="#" data-tab="3" role="tab">สัตตวิเศษ</a><a href="#" data-tab="4" role="tab">สัตตาภิธรรม</a></nav>
+<nav class="ytabs" role="tablist"><a href="#" data-tab="0" class="on" role="tab">ภาพรวม</a><a href="#" data-tab="1" role="tab">สัตตปริเฉท</a><a href="#" data-tab="2" role="tab">สัตตวิเศษ</a><a href="#" data-tab="3" role="tab">ยามอัฐกาล</a><a href="#" data-tab="4" role="tab">สัตตาภิธรรม</a></nav>
 <section class="ypane on" data-pane="0">
 <div class="card hero" id="sumc"><div class="h">ภาพรวม</div>
   <p class="t">${esc(M.title)}</p>
@@ -4042,15 +4053,15 @@ ${topicCard}
 </section>
 
 <section class="ypane" data-pane="2">
+${vxPane}
+</section>
+
+<section class="ypane" data-pane="3">
 ${lagCard}
 
 ${tkCard}
 
 ${yamSecCard}
-</section>
-
-<section class="ypane" data-pane="3">
-${vxPane}
 </section>
 
 <section class="ypane" data-pane="4">
@@ -4158,7 +4169,7 @@ function showTab(n){n=+n||0;if(n<0||n>4)n=0;window.YTAB=n;
   function draw(n){n=Math.max(1,Math.min(999,Math.floor(+n)||1));last=n;N.textContent=T(n);
     var r9=n%9||9,ld=D.c[r9-1],b=[],i;for(i=0;i<7;i++)b.push((ld-1+i)%7+1);
     var sp=[b[0],b[2],b[5]],pw=n+D.pw[sp[0]]+D.pw[sp[1]]+D.pw[sp[2]],r7=pw*3%7,br=r7===0,st=r7||7;
-    var ri=Math.floor((n%21)/7),col=D.rows[ri].indexOf(st),a=D.cells[ri*7+col];
+    var ri=Math.floor(((n-1)%21)/7),col=D.rows[ri].indexOf(st),a=D.cells[ri*7+col];
     var lv=br?-2:a.lv,tt=br?"ขาดดวงชะตา":a.t,dd=br?"หารแล้วเศษ ๐ ตำราถือว่าขาดดวงชะตา ต้องพิจารณาให้รอบคอบก่อนออกคำพยากรณ์":a.d;
     var cls=lv>0?"good":lv<-1?"bad":lv<0?"warn":"mid",rg=["ต้นเทียน","กลางเทียน","โคนเทียน"],cd="";
     var cols=[0,2,5];for(var rr=0;rr<3;rr++)for(var cc=0;cc<7;cc++){var ci=cols.indexOf(cc),ix=ci*3+rr;cd+=ci<0?'<div class="cell tc stx" style="height:'+D.hg+'px"><b>'+T(D.rows[rr][cc])+'</b></div>':cell(D.c[ix],(ix===r9-1?"lag":"")+(rr===0?" stt":""),T(ix+1));}
@@ -4343,7 +4354,7 @@ if (config.runsInWidget) {
     else if (i === 9) {   // v7.7.0 ขนาดตัวอักษรทั้งหน้าแอป (วิเจ็ตไม่เปลี่ยน)
       const cur = fsSet(), q = new Alert();
       q.title = "🔠 ขนาดตัวอักษร";
-      q.message = `ตอนนี้: ${FS_TH[cur]}\n\nปกติ = ขนาดเดิม · ใหญ่ = ใหญ่ขึ้นราว ๑๐% · ใหญ่มาก = ราว ๒๐% (ตารางเลขใหญ่ขึ้นด้วย)\nมีผลทั้งหน้าแอป วิเจ็ตไม่เปลี่ยน · ในหน้าแอปแตะ ก ก ก ใต้ชื่อแอปทางขวาก็เปลี่ยนได้ทันที`;
+      q.message = `ตอนนี้: ${FS_TH[cur]}\n\nปกติ = ขนาดเดิม · ใหญ่ = ใหญ่ขึ้นราว ๑๐% · ใหญ่มาก = ราว ๒๐% (ตารางเลขใหญ่ขึ้นด้วย)\nมีผลทั้งหน้าแอป วิเจ็ตไม่เปลี่ยน · ในหน้าแอปแตะ ก ใต้ชื่อแอปทางขวาก็เปลี่ยนได้ทันที`;
       FS_TH.forEach(x => q.addAction(x)); q.addCancelAction("ยกเลิก");
       const k = await q.present();
       if (k >= 0 && k <= 2) { st.fontLevel = k; writeJSON(F_SETTINGS, st); await sleep(400); await show("✅ ตั้งค่าแล้ว", `ขนาดตัวอักษร: ${FS_TH[k]}\nมีผลเมื่อเปิดหน้าแอปครั้งถัดไป`); }
