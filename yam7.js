@@ -9,6 +9,8 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
+// • v3.10.16 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): แก้สีช่องดาวจร ณ ยามจรตอนแตะเลข – ถ้าช่องนั้นเป็นเลขที่แตะหรือเลขคู่ (ชิ่ง) ไม่ค้างพื้นทึบสีดาว ใช้สีโหมดแตะเหมือนช่องอื่น (เดิมกฎ #t2c ชนะกฎโหมดแตะ จึงเห็นเป็นพื้นทึบ + วงทึบซ้อน) · คะแนนและวิเจ็ตไม่เปลี่ยน
+// • v3.10.15 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): มุมมองตำรารองพับได้ (ภาพรวม + ยามอัฐกาล) · ยามทั้งช่วงกลางวัน/กลางคืนพับได้ · แม่แบบส่วนพับได้ .fold จำสถานะ · การ์ดคู่ดาวเปลี่ยนเป็นแบบวง (เหมือนการ์ดย้ำ) ป้าย ดาว/ฐานรองรับ (เช่น ๖/๑๔) · มาตรตามกลุ่มฐานรองรับ · คู่แนวดิ่งแสดงเป็นบรรทัดประกอบ · คะแนนและวิเจ็ตไม่เปลี่ยน
 // • v3.10.14 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): เมนูกลุ่มเรื่อง ๓ คอลัมน์ · ปุ่มกลับขึ้นด้านบน · ย้ายสารบัญตำราและท้ายหน้าเข้าเมนู/ตั้งค่า · ย้ายป้ายผลรวมหลังชื่อแอปและปุ่มโหมด/ขนาดอักษรขึ้นขวาบน · ปรับการ์ดคู่ดาวแบบภาพที่ ๕ และเอา ย้ำ · ×๒ ออก · วาง Design Template มาตรฐานตัวอักษรและระยะ Blocking ทั้งแอป · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.13 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): ปุ่มโหมดสีปุ่มเดียว (☾/☀︎) · ปุ่มขนาดอักษรปุ่มเดียว (ก วน ๓ ขนาด) · สีตารางยามวิเศษและดาวจร ณ ยามจรในสัตตเลขปริเฉท · เปลี่ยนชื่อแท็บสัตตปริเฉทและสลับยามอัฐกาลไว้หน้าสัตตาภิธรรม · แก้ไส้เทียนหาร ๒๑ แบบนับ ๑ (เลขตั้งพหุคูณ ๗) · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.12 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้เห็นด้วย): ไส้เทียนเลือกสำนวนตามรอบ ๖๓ เลข (สำนวนครบ ๓ แบบทุกบรรทัด) · “ตอนนี้” ต่อท้ายจุดหนุน/จุดที่ต้องระวังจากคำสำคัญภพ (ตัดบรรทัดคำสำคัญ) · เศษ ๐ ไม่แสดงดาว ภพ อวัยวะ และเดือนเคราะห์ · คะแนน/วิเจ็ตไม่เปลี่ยน
@@ -68,7 +70,7 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.14";
+const VERSION = "3.10.16";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
 const BUILD_AT = "2026-12-01T22:40:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
@@ -3159,11 +3161,14 @@ function dashboardHTML(snap) {
         <div class="amp"><div class="ampl"><span>ไม่ดี</span><span>ปานกลาง</span><span>ดี</span></div><div class="ampt"><span class="ampm" style="left:${pos}%"></span></div><div class="ampx">ฐานรองรับ <b>${TH(e.s)} ${esc(sumName(e.s))} · ${esc(M1_GRP_TH[e.grp])}</b> → ผลออกทางนี้ <b>ชัดเป็น ๒ เท่า</b>${e.p.bad ? " · ชนเสีย" : ""}</div></div>
         <div class="pmain">${e.p.bad ? "⚠ " : ""}ผลตามฐานรองรับ (${esc(M1_GRP_TH[e.grp])}) ให้คุณหรือโทษเรื่องนี้ชัดเจนเป็น ๒ เท่า${e.p.bad ? " · ตัวชนเสียมีแต่เรื่องเสีย" : ""}</div>${s9Sup(e)}</div>`; }
     const tn = e.m.exc ? "mid" : e.p.bad || e.kind === "enemy" ? "bad" : e.kind === "good" ? "good" : "mid";
-    const pos = tn === "good" ? 88 : tn === "bad" ? 12 : 50;
     const tag = e.m.exc ? "ข้อยกเว้น" : tn === "bad" ? "ต้องระวัง" : tn === "good" ? "ทางดี" : "กลาง";
-    return `<div class="pc ym ${tn}${e.p.bad ? " chon" : ""}"><div class="ph"><div class="fr">${TH(e.a)}<hr>${TH(e.b)}</div><div><div class="ptl">${esc(P[e.a].n)} × ${esc(P[e.b].n)} · ${esc(e.m.name)}</div><div class="pps">${esc(s9PosE(e))}${cur}</div></div><span class="ptag">${tag}</span></div>
-      <div class="amp"><div class="ampl"><span>ไม่ดี</span><span>ปานกลาง</span><span>ดี</span></div><div class="ampt"><span class="ampm" style="left:${pos}%"></span></div><div class="ampx">ฐานรองรับ <b>${TH(e.s)} ${esc(sumName(e.s))} · ${esc(M1_GRP_TH[e.grp])}</b>${e.p.bad ? " · ชนเสีย" : ""}</div></div>
-      <div class="pmain">${e.p.bad ? "⚠ " : ""}${esc(e.p.text)}</div>${e.m.nick && !/ภาพของคู่/.test(e.p.text) ? `<div class="psup">${esc(e.m.nick)}</div>` : ""}${s9Sup(e)}</div>`; };
+    // v3.10.15 (ผู้ใช้สั่ง) คู่ดาว = ดาวในเรือนของเรื่อง / ฐานรองรับ (ฐาน ๔) เช่น ๖/๑๔ · แบบวงเดียวกับการ์ดย้ำ · มาตรตามกลุ่มฐานรองรับ · คู่แนวดิ่ง (ฐาน ๕–๗) เป็นบรรทัดประกอบ
+    const pos = { bad: 12, mid: 50, good: 88 }[e.grp];
+    const pb = (e.pbTxt || "").replace(/\s*\[[^\]]*\]/g, ""), pbM = pb.replace(new RegExp("^" + P[e.a].n + "บน[^:]*:\\s*"), "");
+    const vp = `<div class="psup"><b>คู่แนวดิ่ง ${TH(e.a)} × ${TH(e.b)}</b> · ${esc(P[e.a].n)} × ${esc(P[e.b].n)} · ${esc(e.m.name)} (${esc(KB_ROW_TH[e.row])} ↔ ${esc(KB_ROW_TH[e.br])}) – ${e.p.bad ? "⚠ " : ""}${esc(e.p.text)}</div>${e.m.nick && !/ภาพของคู่/.test(e.p.text) ? `<div class="psup">${esc(e.m.nick)}</div>` : ""}`;
+    return `<div class="ym pcd ${tn}${e.p.bad ? " chon" : ""}"><div class="yh"><div class="orb fro"><span>${TH(e.a)}</span><i></i><span>${TH(e.s)}</span></div><div class="yt"><div class="ptl">${esc(P[e.a].n)} ${TH(e.a)} บนฐาน${esc(sumName(e.s))} ${TH(e.s)}</div><div class="pps">หลัก ${TH(e.col + 1)} · ${esc(KB_ROW_TH[e.row])} · ${esc(e.h)}${cur}</div></div><span class="ptag">${tag}</span></div>
+      <div class="amp"><div class="ampl"><span>ไม่ดี</span><span>ปานกลาง</span><span>ดี</span></div><div class="ampt"><span class="ampm" style="left:${pos}%"></span></div><div class="ampx">ฐานรองรับ <b>${TH(e.s)} ${esc(sumName(e.s))} · ${esc(M1_GRP_TH[e.grp])}</b> → ${esc(sumWhat(e.s))}${e.p.bad ? " · ชนเสีย" : ""}</div></div>
+      <div class="pmain">${esc(pbM || sumWhat(e.s))}</div>${vp}${e.heavy.length ? `<div class="psup"><b>ชนเสีย</b> · ${esc(e.heavy.join(" "))}</div>` : ""}<details class="pmore"><summary>เรือนที่เลขไปปรากฏ</summary><div class="psup">${esc(e.rel)}</div></details></div>`; };
   const s9TpEnts = tp => S9_ENT.filter(e => s9TopicsOf(e).includes(tp));
   const s9TopicCnt = tp => { const L = s9TpEnts(tp); return L.length ? ` <span class="nb s9tc">📗 ${TH(L.length)}${L.some(e => e.p.bad) ? " ⚠" : ""}</span>` : ""; };
   const s9TopicBlock = tp => { const L = s9TpEnts(tp); return L.length ? `<div class="kbox s9tq"><div class="nxh">📗 คู่ดาวในเรือนของเรื่อง · ตำราหลัก <span class="nb">ไม่คิดคะแนน</span></div>${L.map(s9EntH).join("")}</div>` : ""; };   // v3.10.1: ซ้ำตำราหลัก → main · ขัดแย้ง/เพิ่มเติม → sec
@@ -3175,13 +3180,14 @@ function dashboardHTML(snap) {
     <div class="sub9g">${SUB9.slots.map(s => `<button type="button" class="s9b${s.now ? " now sel" : ""}" data-si="${s.idx}"><b>${TH(s.no)}</b><small>${esc(s.name.slice(0, 4))}</small></button>`).join("")}</div>
     <div class="s9d"><div class="s9dh"><span>ช่วงที่ ${TH(SUB9.cur.no)} · ${esc(SUB9.cur.name)} (ตอนนี้)</span><span>${esc(SUB9.cur.time)} น.</span></div><div class="s9dt">${esc(SUB9.cur.desc)} ${refTag(SUB9.cur.id)}</div></div>
   </div>`;
-  const ovSecItems = [
+  const ovSecArr = [
     `<div class="kitem"><span class="kcoord">ฤกษ์ย่อยช่วงที่ ${TH(SUB9.cur.no)} · ${esc(SUB9.cur.name)} (${esc(SUB9.cur.time)} น.)</span> ${lvlTag(SUB9.cur.l)}<div class="ktxt">${esc(SUB9.cur.desc)} ${refTag(SUB9.cur.id)}</div></div>`,
     ...S9_TR.map(x => `<div class="kitem"><span class="kcoord">${esc(x.coord)}</span> ${lvlTag(x.l)}<div class="ktxt">${esc(x.t)} ${refTag(x.id)}</div></div>`),
     ...S9_SP.sec.slice(0, 3).map(h => `<div class="kitem"><span class="kcoord">${esc(h.coords[0])}</span> ${lvlTag(h.l)}<div class="ktxt">${esc(h.text)} ${refTag(h.id)}</div>${h.mainTxt ? `<div class="kmain">ตำราหลัก: ${esc(h.mainTxt)} ${refTag("M1")}</div>` : ""}</div>`),
     ...(S6O.line ? [`<div class="kitem"><span class="kcoord">สัตตาภิธรรม (วัน/ยามใหญ่)</span><div class="ktxt">${esc(S6O.line)} ${refTag("S6-YX-002")}</div></div>`] : [])
-  ].join("");
-  const ovSecBox = `<div class="kbox"><div class="nxh">📗 มุมมองตำรารอง <span class="nb">ไม่คิดคะแนน</span></div>${ovSecItems}</div>`;
+  ], ovSecItems = ovSecArr.join("");
+  // v3.10.15 (ผู้ใช้สั่ง) พับได้ · ค่าตั้งต้นพับ · จำสถานะด้วย data-fold
+  const ovSecBox = `<details class="kbox fold" data-fold="ovsec"><summary class="nxh">📗 มุมมองตำรารอง <span class="nb">ไม่คิดคะแนน</span><span class="fcnt">${TH(ovSecArr.length)} รายการ</span></summary>${ovSecItems}</details>`;
   const s7Groups = {};
   for (const [sid, v] of Object.entries(KB_V310.s7)) {
     const gk = sid.split("-")[1] || "KR";
@@ -3293,7 +3299,7 @@ ${vxCard(stCard)}`;
     const on = i + 1 === ch.yamNo;
     return `<div class="y16r${on ? " now" : ""}"><span>ยาม ${TH(i + 1)} · ${esc(tm)}</span><b>${esc(P[ld].n)} (${TH(ld)})${on ? " ●" : ""}</b></div>`;
   }).join("")}</div>`;
-  const yamSecCard = `<div class="card mn"><div class="h">📗 มุมมองตำรารอง · ฤกษ์ย่อย ๙ ช่วง &amp; ตาราง ๑๖ ยาม <span class="nb">ไม่คิดคะแนน</span></div>
+  const yamSecCard = `<details class="card mn fold" data-fold="yamsec"><summary class="h">📗 มุมมองตำรารอง · ฤกษ์ย่อย ๙ ช่วง &amp; ตาราง ๑๖ ยาม <span class="nb">ไม่คิดคะแนน</span></summary>
     <div class="sub" style="margin-bottom:4px">แตะช่วง ๑๐ นาทีในยาม ๙๐ นาทีนี้เพื่อดูคำอ่านล่วงหน้าได้ทันที</div>
     ${sub9Widget("yam")}
     ${S9_TR.length ? `<div class="ksubh">ดาวเจ้ายาม × ฐานรวม</div>${S9_TR.map(x => `<div class="kitem"><span class="kcoord">${esc(x.coord)}</span> ${lvlTag(x.l)}<div class="ktxt">${esc(x.t)} ${refTag(x.id)}</div></div>`).join("")}` : ""}
@@ -3302,7 +3308,7 @@ ${vxCard(stCard)}`;
       ${daySeqRule ? `<div class="ks7i" style="margin-top:6px"><b>ลำดับดาวทั้งวัน (${esc(daySeqRule.n)}):</b> ${esc(daySeqRule.t)} ${refTag("S9-P5-0" + (10 + ch.dayIdx))}</div>` : ""}
       ${yamEventRule ? `<div class="ks7i"><b>${esc(yamEventRule.n)}:</b> ${esc(yamEventRule.t)} ${refTag("S9-P5-018")}</div>` : ""}
     </details>
-  </div>`;
+  </details>`;
 
   // ---- การ์ด: จับยามเฉพาะเรื่อง (v6.8) – ทุกเรื่องในตำรา ภาค ๑ หน้า ๑๑๓–๑๑๕ · เรื่อง = สิ่งที่ถาม ของใครก็ได้ที่ถามถึง ----
   const cellH = (x, pl) => pl ? `<div class="tr"><div class="trh"><b>${esc(x.house)}</b><span>แถว${x.kt} · หลัก ${TH(x.col + 1)}</span><i class="sd ${toneCls(x.tone)}"></i></div>
@@ -3848,6 +3854,19 @@ body.fs2{--fs:1.2;--num:25px;--circ:34px;--nm:10.5px}
 .bkrow .bhg .bhl{font-size:11px;display:flex;align-items:center;justify-content:center;padding:0 2px}
 .bkrow .bhg .bhc{height:auto;font-size:15px}
 .bkrow .bhg .bhc b{min-width:26px;height:26px;line-height:26px}
+/* ===== v3.10.15 แม่แบบส่วนพับได้ (.fold) · ใช้กับทุกกล่อง/การ์ดที่พับได้ ===== */
+details.fold>summary{list-style:none;display:flex;align-items:center;gap:var(--g-sm);cursor:pointer;-webkit-user-select:none;user-select:none}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::after{content:"";flex:none;width:7px;height:7px;margin:0 4px 3px 0;border-right:2px solid var(--tx3);border-bottom:2px solid var(--tx3);transform:rotate(45deg);transition:transform .2s}
+details.fold:not([open])>summary::after{transform:rotate(-45deg);margin-bottom:0}
+details.fold .fcnt{margin-left:auto;font-size:var(--t5);font-weight:600;color:var(--tx3)}
+details.card.fold:not([open])>summary.h{margin-bottom:0}
+details.kbox.fold:not([open])>summary.nxh{margin-bottom:0}
+@media (prefers-reduced-motion:reduce){details.fold>summary::after{transition:none}}
+/* การ์ดคู่ดาวแบบวง (ดาว/ฐานรองรับ) */
+.orb.fro{width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:var(--t3);line-height:1.05}
+.orb.fro i{display:block;width:58%;border-top:1.5px solid currentColor;margin:2px 0}
+.ym .ptag{flex:none;background:color-mix(in srgb,var(--yc) 13%,var(--card));color:var(--yc)}
 /* ===== v3.10.0 มุมมองตำรารอง + ฤกษ์ย่อย ๙ ช่วง + พิกัดผัง + สารบัญ Ref ===== */
 .sub9w{margin:6px 0 4px}
 .sub9g{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px;margin-bottom:6px}
@@ -3993,11 +4012,11 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
 #ywc{margin:10px 0 8px}
 .t2t .cell.hit{background:var(--goldbg)}
 :is(#ywc,#t2c) .t2t .cell:is(.lag,.seg),:is(#ywc,#t2c) .lgm .cell:is(.lag,.seg){--p1:var(--tp1);--p2:var(--tp2);--p3:var(--tp3);--p4:var(--tp4);--p5:var(--tp5);--p6:var(--tp6);--p7:var(--tp7);--p8:var(--tp8)}
-:is(#ywc,#t2c) .t2t .cell.lag,:is(#ywc,#t2c) .lgm .cell.lag{background:var(--pc);color:var(--onpc);box-shadow:none}
-:is(#ywc,#t2c) .t2t .cell.lag small,:is(#ywc,#t2c) .lgm .cell.lag small{color:var(--onpc);opacity:.9}
+:is(#ywc,#t2c) .t2t:not(.tapping) .cell.lag,:is(#ywc,#t2c) .lgm .cell.lag{background:var(--pc);color:var(--onpc);box-shadow:none}
+:is(#ywc,#t2c) .t2t:not(.tapping) .cell.lag small,:is(#ywc,#t2c) .lgm .cell.lag small{color:var(--onpc);opacity:.9}
 .cell.seg{outline:2px dashed var(--gold);outline-offset:-3px}
 #ywc .t2t .cell.seg,#ywc .lgm .cell.seg{background:color-mix(in srgb,var(--pc) 18%,var(--tile));outline:2px dashed var(--pc);outline-offset:-3px}
-#ywc .t2t .cell.lag.seg{background:var(--pc);color:var(--onpc);outline:2px dashed var(--onpc);outline-offset:-4px}
+#ywc .t2t:not(.tapping) .cell.lag.seg{background:var(--pc);color:var(--onpc);outline:2px dashed var(--onpc);outline-offset:-4px}
 #ywc .t2t .cell.ly.hit,#t2c .t2t .cell.ly.hit{background:color-mix(in srgb,var(--pc) 16%,var(--goldbg))}
 :is(#ywc,#t2c) .t2t.tapping .cell.lag:not(.rp):not(.rb){background:var(--tile);color:var(--tx);outline:none}
 :is(#ywc,#t2c) .t2t.tapping .cell.lag:not(.rp):not(.rb) small{color:var(--sub)}
@@ -4040,11 +4059,11 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
   <div class="nxh">ฤกษ์ย่อย ๙ ช่วงในยาม ๙๐ นาที <span class="nb">ตำรารอง · ไม่คิดคะแนน</span></div>${sub9Widget("ov")}${ovSecBox}
 </div>
 
-<div class="card mn">
-  <div class="h">ยามทั้งช่วง${ch.isNight ? "กลางคืน" : "กลางวัน"} · ${esc(dayTxt)}</div>
+<details class="card mn fold" data-fold="ovyam" open>
+  <summary class="h">ยามทั้งช่วง${ch.isNight ? "กลางคืน" : "กลางวัน"} · ${esc(dayTxt)}<span class="fcnt">ตอนนี้ ยาม ${TH(ch.yamNo)}</span></summary>
   ${tl}
   <div class="leg"><span>จุด ๓ ดวง = ผล${SYS.base} ยามต้น · กลาง · ปลาย</span><span><i style="background:var(--good)"></i>คุณ</span><span><i style="background:var(--mid)"></i>กลาง</span><span><i style="background:var(--bad)"></i>โทษ</span><span>★ ช่วงดีของยาม</span></div>
-</div>
+</details>
 
 <div class="ovh">ภาพรวมแต่ละศาสตร์</div>
 ${ovT2}
@@ -4089,6 +4108,7 @@ ${S6O.yu || ""}
 <button type="button" id="btt" class="btt" aria-label="กลับขึ้นด้านบน" title="กลับขึ้นด้านบน">↑</button>
 <script>
 (function(){var t=document.querySelector(".thm");if(t&&t.getAttribute("data-th")==="auto"&&window.matchMedia){var d=matchMedia("(prefers-color-scheme: dark)").matches,a=t.querySelectorAll("a");for(var i=0;i<a.length;i++)a[i].classList.toggle("on",a[i].getAttribute("data-m")===(d?"dark":"light"));}})();
+(function(){var S=null;try{S=window.localStorage;S&&S.getItem("x");}catch(e){S=null;}var L=document.querySelectorAll("details.fold[data-fold]");for(var i=0;i<L.length;i++)(function(d){var k="yam7.fold."+d.getAttribute("data-fold");try{var v=S&&S.getItem(k);if(v==="1")d.open=true;else if(v==="0")d.open=false;}catch(e){}d.addEventListener("toggle",function(){try{S&&S.setItem(k,d.open?"1":"0");}catch(e){}});})(L[i]);})();
 (function(){var b=document.getElementById("btt");if(!b)return;function tg(){b.classList.toggle("on",(window.pageYOffset||document.documentElement.scrollTop||0)>260);}window.addEventListener("scroll",tg,{passive:true});tg();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();
 window.YTAB=0;
 function showTab(n){n=+n||0;if(n<0||n>4)n=0;window.YTAB=n;
