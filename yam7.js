@@ -9,7 +9,11 @@
 //   · เรือนของแต่ละเรื่องตาม ภาค ๑ หน้า ๑๑๓–๑๑๔ (+เรือนประกอบฐาน ๘/๙) · เรือนสัมพันธ์ ๑๑๙ คำ · ดาว×ฐานบวก ๙๑ คำ · ฐานพิเศษ
 //   · ดาวเจ้ายาม×ยามต้น/กลาง/ปลาย · แตะเลขในตารางสัตตเลขปริเฉท = ชิ่งทอดเดียว + คำอ่าน · เลขแถว ๑–๙ · ส่วนที่ไม่มีในตำราติดป้าย “ตีความโดยพิสดาร”
 // • v6.9: สัตตเลขปริเฉทตั้งจากเวลา ๑๒ ชม. (ชั่วโมง · นาทีตัวแรก · ตัวหลัง) · เปลี่ยนชื่อ ๗ ตัวกาลชะตา → ยามอัฐกาล · ผังภูมิทักษาวันจร
-// • v3.10.8 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): จับยามเฉพาะเรื่องจัดตามหมวดแบบ Satta7 (ความรัก ๒ · การงาน ๖ · การเงิน ๓ · ครอบครัว ๘ · สุขภาพ ๓ · อื่นๆ ๖) · แตะหมวด → เรื่องย่อย → คลี่ทุกส่วนของเรื่อง (details เปิดหมด) · ระดับดี–ร้ายย้ายเป็นป้ายและควรทำ ✎ ในแต่ละเรื่อง · คำอ่านข้ามหมวดอยู่ท้ายหมวดอื่นๆ · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.12 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้เห็นด้วย): ไส้เทียนเลือกสำนวนตามรอบ ๖๓ เลข (สำนวนครบ ๓ แบบทุกบรรทัด) · “ตอนนี้” ต่อท้ายจุดหนุน/จุดที่ต้องระวังจากคำสำคัญภพ (ตัดบรรทัดคำสำคัญ) · เศษ ๐ ไม่แสดงดาว ภพ อวัยวะ และเดือนเคราะห์ · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.11 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): ไส้เทียนแสดง “ตอนนี้” + “เรื่องที่ถาม” + ควรทำ ✎ ประกอบจากระดับตามตำรา × คำสำคัญ ๒๑ ภพ (ST_KW_Y) · สำนวนเลือกตามเลขตั้ง · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.10 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): คำทำนายไส้เทียนเป็นประโยคเดียวไม่ระบุเรื่อง ✎ ผู้ถามนึกเรื่องใดก็ตอบได้ · ตัดชิปหมวด · คำตำราเจ็บไข้เป็นบรรทัดกำกับ · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.9 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): แท็บใหม่ “สัตตวิเศษ” (ระหว่างยามอัฐกาลกับสัตตาภิธรรม) รับวิชาเสริม ๓ ตัว · ภาพรวมหัวแท็บสัตตเลข/ยามอัฐกาล/สัตตาภิธรรมย้ายไปแท็บภาพรวม · ยามวิเศษใช้ตารางสัตตเลข ๗ ตัว ๙ ฐานตัวเดียวกัน (mkT2Grid · แตะ · สี) · ผังไส้เทียนใช้ช่องขนาดเดียวกัน · ไส้เทียนอ่านได้ทุกหมวด ✎ (ST_GEN_Y) · คะแนน/วิเจ็ตไม่เปลี่ยน
+// • v3.10.8 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): จับยามเฉพาะเรื่องจัดตามหมวดแบบ Satta7 (ความรัก ๒ · การงาน ๖ · การเงิน ๓ · ครอบครัว ๘ · สุขภาพ ๓ · อื่นๆ ๖) · แตะหมวด → เรื่องย่อย → คลี่ทุกส่วนของเรื่อง (details เปิดหมด) · ระดับดี–ร้ายย้ายเป็นป้ายและควรทำ ✎ ในแต่ละเรื่อง · คำอ่านข้ามหมวดอยู่ท้ายหมวดอื่นๆ · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.7 (๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): รวม “จับยามเฉพาะเรื่อง” กับ “ตรวจผัง ๙ ฐาน” เป็นการ์ดเดียวแบบ Satta7 (ระดับ ดี–ร้าย + ปุ่มกรองหมวด) · ตำรารองจัดเข้าเรื่องตามหลัก secTopicOf ของ Satta7 ที่เหลือ = คำอ่านข้ามหมวด · เพิ่มวิชาเสริม ๓ ตัว (ยามวิเศษ · ยามตัดสินดวง · ไส้เทียนใช้ผังสัตตเลขปริเฉท + เลขตั้งสุ่ม) · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.6 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง): ปรับดีไซน์ – รหัสอ้างอิงย้ายไป "สารบัญอ้างอิงตำรา" (รวมรหัสที่ใช้ในหน้านี้) · การ์ดคู่ดาวแบบเศษส่วน+ขอบสี · การ์ด “ย้ำ” วงซ้อน+มาตรขยายผล · "เพราะ" พับได้ · ขนาดตัวอักษร ๕ ชั้นทุกแท็บ · คะแนน/วิเจ็ตไม่เปลี่ยน
 // • v3.10.5 (อัปเดตล่าสุด ๑ ธ.ค. ๒๕๖๙ · ผู้ใช้สั่ง · คะแนนเปลี่ยน): ดาว × ฐานบวกครบตามตำราหลัก ภาค ๑ (M1-PB ๕๓ คู่ น.๖๕–๖๗) – เพิ่มฐานเล็ก ๓ อังคาร ๔ พุธ ๕ พฤหัสบดี ๗ เสาร์ เป็นเจ้าของฐาน (คู่ธาตุ/สมพล/มิตร/ศัตรูบนฐานเล็กคิดคะแนนแล้ว) · บรรทัดดาว×ฐานรองรับในกล่องคู่ดาว · สร้าง score_baseline ใหม่
@@ -62,7 +66,7 @@
 //   · การ์ดจับยามเฉพาะเรื่อง ๒๘ เรื่อง (เรือนตาม ภาค ๑ หน้า ๑๑๓–๑๑๕) + กฎสุขภาพ อุบัติเหตุ ผ่าตัด ยานพาหนะ ต่างประเทศ · ลักษณะดาว
 // กฎให้คะแนนเป็นการออกแบบเพื่อสรุปผล (อิงหลักตำรา แต่ตัวเลขคะแนนกำหนดเอง) – ใช้เพื่อความบันเทิง
 
-const VERSION = "3.10.8";
+const VERSION = "3.10.12";
 // เครดิตผู้พัฒนา (v3.9.0): แสดงในหน้า "เกี่ยวกับ" (เว็บ) และเมนู (Scriptable) · ฝัง meta/manifest + คีย์ credit ในผลที่บันทึก
 const CREDIT = { by: "ตุนท์ วิชธุว (เจ้าฟ้า)", line: "พัฒนาโดย ตุนท์ วิชธุว (เจ้าฟ้า)", year: "๒๕๖๙" };
 const BUILD_AT = "2026-12-01T21:00:00+07:00";   // วันที่และเวลาที่อัปเดตล่าสุดของรุ่นนี้ (แก้ทุกครั้งที่ออกรุ่นใหม่)
@@ -2822,6 +2826,57 @@ const stSevY = at => ST_HEAVY_Y.includes(at.house) ? { lv: -2, t: "หนัก�
   : at.heavy.some(h => ST_HEAVY_Y.includes(h)) ? (at.g === "good" ? { lv: 0, t: "เจ็บป่วยแต่ไม่หนัก", d: `ดาวที่เศษตกชน${at.heavy.filter(h => ST_HEAVY_Y.includes(h)).join(" ")} จึงมีเจ็บป่วยหรือเข้าโรงพยาบาล แต่ฐาน ${TH(at.sum)} ดี และมี${at.house}รับไว้ จึงไม่เป็นอะไรมาก` }
     : { lv: -1, t: "เจ็บป่วยต้องระวัง", d: `ดาวที่เศษตกชน${at.heavy.filter(h => ST_HEAVY_Y.includes(h)).join(" ")} บนฐาน ${TH(at.sum)} ที่ไม่ดี ถ้าป่วยอยู่แล้วมักหนักและเรื้อรัง` })
   : { lv: 1, t: "ไม่พบเกณฑ์เจ็บป่วยเด่น", d: `เศษตก${at.house} ไม่ชนมรณะ พยายะ อริ` };
+// v3.10.9 (ผู้ใช้ขอ): อ่านไส้เทียนเป็นเรื่องทั่วไป ✎ · ใช้ระดับเดียวกับเกณฑ์ตำรา (stSevY) แล้วแปลเป็นภาษาของแต่ละหมวด · หมวดสุขภาพใช้คำตำราตรง
+const stKeyY = at => ST_HEAVY_Y.includes(at.house) ? "heavy" : at.house === "หินะ" ? "hina" : at.heavy.some(h => ST_HEAVY_Y.includes(h)) ? (at.g === "good" ? "bend" : "warn") : "clear";
+// v3.10.11 (ผู้ใช้สั่ง): คำทำนายไส้เทียนแบบไม่ระบุเรื่อง ✎ = ระดับ (เกณฑ์ตำรา stSevY → stKeyY) × คำสำคัญของภพที่เศษตก (ST_KW_Y · ความหมายภพ HOUSE_MEAN)
+// สองบรรทัด: “ตอนนี้” (ถามถึงขณะปัจจุบัน) · “เรื่องที่ถาม” (นึกเรื่องใดไว้ก็ตอบได้) · ถ้อยคำเลือกตามเลขตั้ง (เลขต่างกันได้สำนวนต่างกัน ความหมายเท่าเดิม)
+const ST_KW_Y = {
+  อัตตะ: { k: "ตัวเอง", g: "ลงมือและตัดสินใจเองแล้วได้ผล", b: "ติดอยู่ที่ตัวเราเอง ใจร้อนหรือคิดมากไป" },
+  หินะ: { k: "ความผิดหวัง ของเก่า", g: "เรื่องเก่าที่ค้างอยู่คลี่คลาย", b: "ผิดหวังเล็กน้อยหรือเสียแรงเปล่า" },
+  ธนัง: { k: "ข้าวของ ทุนในมือ", g: "มีของหรือทุนในมือพอใช้", b: "ต้องเสียของหรือเงินในมือไปบ้าง" },
+  ปิตา: { k: "ผู้ใหญ่ ผู้มีอำนาจ", g: "ผู้ใหญ่หรือคนมีอำนาจช่วยหนุน", b: "ผู้ใหญ่ไม่เห็นด้วยหรือถูกกดดันจากเบื้องบน" },
+  มาตา: { k: "ผู้อุปการะ", g: "มีผู้ใหญ่ใจดีคอยดูแลอุปถัมภ์", b: "คนที่เคยช่วยดูแลช่วยได้ไม่เต็มที่" },
+  โภคา: { k: "หลักทรัพย์ ความมั่นคง", g: "มีหลักที่มั่นคง ของดีเข้ามา", b: "หลักที่พึ่งพายังไม่มั่นคง" },
+  มัชฌิมา: { k: "ความพอดี คนกลาง", g: "มีคนกลางช่วยประสาน ได้ผลพอดีตัว", b: "ยังครึ่งๆ กลางๆ ไม่สุดทาง" },
+  ตนุ: { k: "ความคิด ความมั่นใจ", g: "คิดถูกทาง มีความมั่นใจ", b: "ใจยังลังเล ไม่นิ่ง" },
+  กดุมภะ: { k: "เงิน รายได้", g: "มีเงินหรือผลตอบแทนเข้ามาทางดี", b: "มีเรื่องเงินหรือค่าใช้จ่ายมาถ่วง" },
+  สหัชชะ: { k: "เพื่อน คนรอบตัว", g: "เพื่อนหรือคนรอบตัวช่วยเหลือ", b: "คนรอบตัวไม่ช่วยอย่างที่คิด" },
+  พันธุ: { k: "คนใกล้ชิด ที่อยู่", g: "คนใกล้ชิดและที่ทางเอื้ออำนวย", b: "คนใกล้ชิดหรือเรื่องที่อยู่ยังเป็นภาระ" },
+  ปุตตะ: { k: "สิ่งใหม่ คนรุ่นใหม่", g: "สิ่งใหม่หรือคนรุ่นใหม่นำผลดีมา", b: "สิ่งใหม่หรือผู้น้อยยังไม่ได้ดั่งใจ" },
+  อริ: { k: "อุปสรรค คู่แข่ง", g: "ฝ่าคู่แข่งและอุปสรรคไปได้", b: "มีคู่แข่ง ศัตรู หรือข้อขัดข้องมาขวาง" },
+  ปัตนิ: { k: "อีกฝ่าย คู่ หุ้นส่วน", g: "อีกฝ่ายร่วมมือดี", b: "อีกฝ่ายไม่ร่วมมือหรือคุยกันไม่ลงตัว" },
+  มรณะ: { k: "การสูญเสีย การสิ้นสุด", g: "เรื่องเก่าจบลงเพื่อเริ่มใหม่", b: "มีการสูญเสียหรือต้องจบเรื่องเดิม" },
+  ศุภะ: { k: "ความสุข ชื่อเสียง", g: "มีข่าวดี ความสุขและชื่อเสียงตามมา", b: "ความสุขที่หวังยังมาไม่เต็มที่" },
+  กัมมะ: { k: "งานที่ทำ ความเพียร", g: "ความขยันและสิ่งที่ลงมือทำส่งผลดี", b: "ต้องออกแรงมากกว่าที่คิด" },
+  ลาภะ: { k: "ลาภ ผลกำไร", g: "มีลาภหรือผลกำไรมาให้", b: "ลาภที่หวังยังไม่มาหรือมาน้อย" },
+  พยายะ: { k: "ความไม่สมหวัง เรื่องแอบแฝง", g: "เรื่องที่ปิดบังเปิดเผยออกมาทางดี", b: "ไม่สมหวัง มีเรื่องแอบแฝงหรือมีตำหนิ" },
+  ทาสา: { k: "ภาระ ผู้ช่วย", g: "มีคนช่วยรับงานรับภาระ", b: "ภาระจุกจิกรบกวนอยู่บ้าง" },
+  ทาสี: { k: "ผู้ช่วย คนใกล้ตัว", g: "มีคนใกล้ตัวคอยช่วยเหลือ", b: "ต้องรับภาระแทนคนใกล้ตัว" } };
+const ST_GEN_Y = {
+  clear: { t: "ทางโล่ง",
+    now: ["ทุกอย่างราบรื่น ดำเนินไปเรียบร้อยด้วยดี หากจะเริ่มใหม่ก็ย่อมได้", "เรื่องราวเข้าที่เข้าทาง ไม่มีอะไรน่าห่วง ทำต่อหรือเริ่มใหม่ก็ได้", "ทางเปิด ใจสบาย ทำสิ่งที่ตั้งใจได้เต็มที่"],
+    q: ["ไปได้ด้วยดี {g}", "ได้ตามที่หวัง {g}", "ไม่มีอะไรขวาง {g} ทำได้เลย"],
+    adv: ["เดินหน้าตามที่ตั้งใจได้", "เริ่มได้เลย อย่าปล่อยให้โอกาสผ่านไป", "ใช้ช่วงนี้ทำเรื่องที่ค้างไว้ให้เสร็จ"] },
+  hina: { t: "เสียเล็กน้อย จบเร็ว",
+    now: ["มีเรื่องกวนใจเล็กน้อย แต่ไม่กระทบภาพรวม ไม่นานก็คลี่คลาย", "อาจผิดหวังหรือเสียไปบ้างนิดหน่อย ปล่อยวางได้แล้วจะเบาลง", "มีสะดุดเล็กๆ แต่ยังเดินต่อได้ตามปกติ"],
+    q: ["เสียไปบ้างเล็กน้อย แต่ไม่หนัก ไม่นานก็ผ่าน", "ได้ไม่เต็มร้อย อาจ{b} แต่ยังพอไปได้", "ไม่ได้ดั่งใจทั้งหมด แต่ไม่เสียหายมาก ไม่นานก็คลี่คลาย"],
+    adv: ["ยอมเสียเล็กน้อยเพื่อให้จบเร็ว", "อย่าเก็บมาคิดมาก ทำต่อได้", "ปล่อยเรื่องเล็กไป แล้วเดินต่อ"] },
+  bend: { t: "สะดุดแต่ผ่านได้",
+    now: ["ต้องเหนื่อยและมีสะดุดบ้าง แต่มีคนหรือสิ่งช่วยพยุง จึงผ่านไปได้", "มีเรื่องติดขัดอยู่บ้าง แต่ฐานยังมั่น ค่อยๆ แก้ก็ผ่าน", "ต้องออกแรงมากกว่าปกติ แต่ไม่ได้สู้อยู่คนเดียว"],
+    q: ["มีสะดุดเพราะ{hs}ก่อน แต่{g} สุดท้ายผ่านได้", "ต้องเหนื่อยกับ{hs}หน่อย แต่{g} จึงไม่เสียหาย", "เจอ{hs}มาขวางบ้าง แต่{g} จึงยังไปต่อได้"],
+    adv: ["หาคนช่วย อย่าลุยคนเดียว", "ค่อยเป็นค่อยไป ใช้คนช่วยให้เป็นประโยชน์", "อดทนอีกนิด แล้วจะผ่านไปได้"] },
+  warn: { t: "ขาลง ต้องระวัง",
+    now: ["อะไรๆ ไม่ค่อยเป็นใจ เรื่องที่มีปัญหาอยู่แล้วอาจยืดเยื้อ ยังไม่ควรเริ่มเรื่องใหม่", "ดวงถ่วง ระวังความผิดพลาดและการตัดสินใจเร็วเกินไป", "เป็นช่วงขาลง ทำเท่าที่จำเป็น เก็บแรงไว้ก่อน"],
+    q: ["ยังไม่เป็นใจ เพราะมี{hs}แฝงอยู่ และ{b}", "มีแรงถ่วงจาก{hs} {b} ถ้ามีปัญหาอยู่แล้วมักยืดเยื้อ", "ยังไม่ราบรื่น {b} และมี{hs}ซ้ำเติม"],
+    adv: ["ชะลอไว้ก่อน เลี่ยงเดือนเคราะห์", "ตรวจทานให้รอบคอบก่อนตัดสินใจ", "ทำเท่าที่จำเป็น ยังไม่เพิ่มภาระ"] },
+  heavy: { t: "หนัก ยืดเยื้อ",
+    now: ["มีเรื่องหนักใจที่แก้ยาก ต้องใช้เวลา ไม่ควรเริ่มอะไรใหม่", "เป็นช่วงหนัก ทุกอย่างช้าและติดขัด ตั้งหลักให้มั่นก่อน", "มีแรงต้านมาก ถอยออกมาดูก่อนจะดีกว่า"],
+    q: ["หนักและแก้ยาก เพราะ{b} ต้องใช้เวลานาน", "ยังไม่ควรเดินหน้า เพราะ{b} รอให้ผ่านช่วงนี้ไปก่อน", "มีแรงต้านมาก {b} ฝืนทำตอนนี้มักเสียมากกว่าได้"],
+    adv: ["งดเรื่องสำคัญ ตั้งหลักก่อน", "รักษาสิ่งที่มีไว้ก่อน ยังไม่ต้องเพิ่มเรื่องใหม่", "หาที่ปรึกษา แล้วค่อยตัดสินใจ"] },
+  broken: { t: "ยังตัดสินไม่ได้",
+    now: ["ยังดูทางไม่ออก ตำราว่าขาดดวงชะตา"],
+    q: ["ยังตอบไม่ได้ว่าจะออกทางไหน ต้องพิจารณาให้รอบคอบ"],
+    adv: ["ตั้งเลขใหม่ หรือใช้ยามวิเศษ ยามตัดสินดวงประกอบ"] } };
 const stCandleY = R => [0, 2, 5].flatMap(c => [R.day[c], R.month[c], R.year[c]]);
 function saiThianY(R, B, num, m0, d0) {   // num = เลขตั้ง (จำนวนเต็มบวก)
   const candle = stCandleY(R), rem9 = (num % 9) || 9, landed = candle[rem9 - 1];
@@ -2989,22 +3044,25 @@ function dashboardHTML(snap) {
   const tkLegOne = (ic, r, p) => `<span>${ic} ${r} = ${esc(P[p].n)} ${p === 8 ? "(๘ ไม่มีในแถวเลขดาว)" : TH(p)} · รวม ${SUM_OWN[p].map(TH).join(" ")}</span>`;
   const tkLeg = `<div class="leg2">${tkLegOne("⭐", "ศรี", SRI)}${tkLegOne("🔥", "กาลกิณี", KAL)}</div><div class="leg2"><span>เลขฐาน ๔ <b style="color:var(--good)">เขียว</b> กลุ่มดี · <b style="color:var(--mid)">ทอง</b> กลาง · <b style="color:var(--bad)">แดง</b> ร้าย (กลุ่มตามตำรา ยังไม่รวมชนเสีย)</span></div>`;
   const SUM_SHORT = v => (v === 20 ? "เสาร์กำลัง๒" : sumName(v).replace(/^กำลังพระ/, "").replace(/^พระ/, ""));
-  const t2cell = (k, i) => {
-    const t = T2L.find(x => x[0] === k)[1];
+  // v3.10.9: ตารางสัตตเลขเป็นตัวสร้างกลาง (R, B, o) ใช้ทั้งตารางเวลาและยามวิเศษ · o.hit หลักที่อ่าน · o.yl เลขที่วงในฐาน ๕–๙ · o.rk แถวลัคนา · o.mk ชั้นเพิ่มของช่อง
+  const mkT2Cell = (R, B, o) => (k, i) => {
+    const t = T2L.find(x => x[0] === k)[1], ex = o.mk ? o.mk(k, i) : "";
     if (t === "g" || t === "s") {
       // v7.1.2 ลัคนาและลัคน์ ๓ ฐานย้ายไปยามอัฐกาลแล้ว → ตารางสัตตเลขไม่ไฮไลต์ช่องลัคนา/ดาวเจ้ายามในแถว ๑–๓ · คงแถบหลักที่อ่าน (ฐานรวม จรทับพื้น)
-      const v = t2.rows[k][i], hit = i === t2.col;
-      return `<div class="cell tc t2${t}${t === "g" ? " p" + v + " tap" : " sg-" + SUMGRP(v)}${hit ? " hit" : ""}" data-c="${k}${i}"><b>${keep(v)}</b><small${nmCls(t === "g" ? HOUSES[k][i] : SUM_SHORT(v))}>${t === "g" ? HOUSES[k][i] : esc(SUM_SHORT(v))}</small>${tkMark(v, t === "s")}</div>`;
+      const v = R[k][i], hit = i === o.hit;
+      return `<div class="cell tc t2${t}${t === "g" ? " p" + v + " tap" : " sg-" + SUMGRP(v)}${hit ? " hit" : ""}${ex}" data-c="${k}${i}"><b>${keep(v)}</b><small${nmCls(t === "g" ? HOUSES[k][i] : SUM_SHORT(v))}>${t === "g" ? HOUSES[k][i] : esc(SUM_SHORT(v))}</small>${tkMark(v, t === "s")}</div>`;
     }
-    const v = B59[k][i], H = k === "b8" ? H8 : k === "b9" ? H9 : null;
+    const v = B[k][i], H = k === "b8" ? H8 : k === "b9" ? H9 : null;
     // v6.7.2: ฐาน ๕–๗ วงเลขดาวเจ้ายามเฉพาะฐานที่คู่กับแถวลัคนา (๑→๕ ๒→๖ ๓→๗) · ฐาน ๘ ๙ วงทุกช่อง
-    const lyOn = v === yl && (H || k === PAIR57[T2.rk]);
-    return `<div class="cell tc t2${t} p${v}${H ? " tap" : ""}${lyOn ? " ly" : ""}" data-c="${k}${i}"><b>${keep(v)}</b>${H ? `<small${nmCls(H[i])}>${H[i]}</small>` : ""}${tkMark(v, false)}</div>`;
+    const lyOn = v === o.yl && (H || k === PAIR57[o.rk]);
+    return `<div class="cell tc t2${t} p${v}${H ? " tap" : ""}${lyOn ? " ly" : ""}${ex}" data-c="${k}${i}"><b>${keep(v)}</b>${H ? `<small${nmCls(H[i])}>${H[i]}</small>` : ""}${tkMark(v, false)}</div>`;
   };
   // v6.7: เลขแถว ๑–๙ ด้านซ้าย (ฐาน ๑ วัน ๒ เดือน ๓ ปี ๔ รวม ๕–๗ ๘ ๙)
   const t2nums = `<div class="t2rn" style="height:${ty}px">` + T2L.map(([k, t], n) => `<span style="top:${top[k]}px;height:${T2H[t]}px">${TH(n + 1)}</span>`).join("") + `</div>`;
-  const t2grid = `<div class="t2w">${t2nums}<div class="t2t" style="height:${ty}px">${t2lines}` + T2L.map(([k, t]) =>
-    `<div class="t2row" style="top:${top[k]}px;height:${T2H[t]}px">${[...Array(7)].map((_, i) => t2cell(k, i)).join("")}</div>`).join("") + `</div></div>`;
+  const mkT2Grid = (R, B, o) => { const cl = mkT2Cell(R, B, o);
+    return `<div class="t2w">${t2nums}<div class="t2t" style="height:${ty}px">${t2lines}` + T2L.map(([k, tt]) =>
+    `<div class="t2row" style="top:${top[k]}px;height:${T2H[tt]}px">${[...Array(7)].map((_, i) => cl(k, i)).join("")}</div>`).join("") + `</div></div>`; };
+  const t2grid = mkT2Grid(t2.rows, B59, { hit: t2.col, yl, rk: T2.rk });
   const TAP = {};
   ["day", "month", "year", "b8", "b9"].forEach(k => { for (let i = 0; i < 7; i++) TAP[`${k}${i}`] = tapRead(t2.rows, B59, k, i); });
   const TW = ["ร้าย", "กลาง", "ดี"];
@@ -3080,7 +3138,7 @@ function dashboardHTML(snap) {
     <details class="akd"><summary>ที่มาของผล · คะแนน${esc(r.name)}</summary>${whyOne(r)}</details></div>`; };
   const ovT2 = ovSci(S.rows[1], "ภาพรวมสัตตเลขปริเฉท", `ตารางเวลา ${hm(when)} · ${T2MODE_TH[t2.mode]} · หลักที่ ${TH(t2.col + 1)}`, `<div class="cv ${toneCls(T2.tone)}" style="margin-top:8px">${T2.lines.map((x, i) => `<div${i ? ` class="cvl"` : ""}>${esc(x)}</div>`).join("")}</div>`);
   const ovBase = ovSci(S.rows[0], "ภาพรวมยามอัฐกาล", `ดาวประธาน${esc(P[ch.yamLord].n)} ${TH(ch.yamLord)} · ลัคนาจรเรือน${esc(a.lagnaHouse)} · ${hm(yamStart)}–${hmE(yamEnd)} · ${SUBN[ch.sub]}`, `<div class="kv" style="margin-top:8px"><span>ทักษา</span><p>ดาวประธาน${esc(P[ch.yamLord].n)}เป็น “<b>${esc(a.role)}</b>” ของวัน${esc(P[c.taksaLord].n)} – ${esc(TAKSA_MEAN[a.role])}</p></div>`);
-  const S6P = s6DyPane(when), S6O = typeof S6P === "string" ? { ov: S6P, day: "", yam: "", line: "" } : S6P;
+  const S6P = s6DyPane(when), S6O = typeof S6P === "string" ? { ov: S6P, day: "", yam: "", line: "" } : S6P, S6MV = typeof S6P !== "string";   // v3.10.9 ภาพรวมย้ายไปแท็บภาพรวม (ถ้าอยู่นอกปฏิทิน คงการ์ดแจ้งไว้ในแท็บเดิม)
   // v3.10.0 ตำรารองบริบทจับยาม (ไม่คิดคะแนน · คงผัง/ตารางเดิมครบทุกแท็บ)
   const SUB9 = subYam9(ch, when, yamStart);
   const S9_T2 = evalS9Chart(t2.rows, B59);
@@ -3168,13 +3226,18 @@ function dashboardHTML(snap) {
   const YD = yamDecideY(t2.rows, B59, ch.yamLord, S9_ENT);
   const LAYER_TH = ["ยามต้น", "ยามกลาง", "ยามปลาย"], LROW_TH = ["แถวบน", "แถวกลาง", "แถวล่าง"];
   const vxGrid = (R, mark) => `<div class="vxg"><span></span>${[...Array(7)].map((_, c) => `<span class="vxc">${TH(c + 1)}</span>`).join("")}${ROW3.map((k, ri) => `<span class="vxr">${LROW_TH[ri].slice(3)}</span>${R[k].map((v, c) => `<b class="vxn p${v}${mark(k, c) ? " " + mark(k, c) : ""}">${TH(v)}<small>${esc(HOUSES[k][c])}</small></b>`).join("")}`).join("")}<span class="vxr">ฐาน ๔</span>${R.sum.map((v, c) => `<i class="vxs s${SUMGRP(v)}${mark("sum", c) ? " " + mark("sum", c) : ""}">${TH(v)}</i>`).join("")}</div>`;
+  const YWTAP = {}; ["day", "month", "year", "b8", "b9"].forEach(k => { for (let i = 0; i < 7; i++) YWTAP[`${k}${i}`] = tapRead(YW.R, YW.B, k, i); });
+  const YWTAPJS = JSON.stringify(YWTAP, (k, v) => (k === "h" && typeof v === "string" ? thaiTxtHTML(v) : v)).replace(/</g, "\\u003c");
   const ywTps = TOPICS.filter(tp => tp.cells && tp.cells.some(([k, h]) => k === YW.row && h === YW.house));
   const ywCard = `<div class="vx">
     <div class="vxh"><span class="vxi">🔮</span><div><b>ยามวิเศษ ๗ ตัว ๙ ฐาน</b><small>เรื่องเฉพาะหน้าที่เขามาถาม · ใช้ได้ภายใน ๑ สัปดาห์–๑ เดือน</small></div></div>
     <div class="vxans"><div class="vxbig p${YW.star}">${TH(YW.star)}</div><div><div class="vxt">ดาว${esc(P[YW.star].n)} ตก <b>${esc(YW.house)}</b> · ฐาน ${TH(YW.sum)} ${esc(sumName(YW.sum))}</div>
       <div class="vxd">${esc(HOUSE_MEAN[YW.house] || "")}${ywTps.length ? ` → เปิดเรื่อง ${ywTps.map(tp => `<span class="tqj ${(TT.find(s => s.tp.k === tp.k) || {agree:{v5:0}}).agree.v5 >= 0 ? "cg" : "cb"}" data-i="${TT.findIndex(s => s.tp.k === tp.k)}">${tp.ic} ${esc(tp.k)}</span>`).join(" ")}` : ""}</div>
       <div class="vxd">ฐานรองรับ: ${esc(sumText(YW.sum, YW.cn.bad))}${YW.cn.bad ? ` · ชนเสีย ${esc([...new Set(YW.cn.heavy)].join(" "))}` : ""}</div></div></div>
-    ${vxGrid(YW.R, (k, c) => (k === "day" && c === YW.segCol ? "seg" : "") + (k === YW.row && c === YW.col ? " hit" : "") || (k === "sum" && c === YW.col ? "hit" : ""))}
+    <div id="ywc">${mkT2Grid(YW.R, YW.B, { hit: YW.col, yl: YW.star, rk: YW.row, mk: (k, i) => (k === "day" && i === YW.segCol ? " seg" : "") + (k === YW.row && i === YW.col ? " lag" : "") })}
+    ${tkLeg}
+    <div class="leg2"><span>${lgm("seg", YW.star)}ดาวของช่วง ๑๐ นาที (แถวบน)</span><span>${lgm("lag", YW.star)}จุดพยากรณ์</span><span>${lgm("ly", YW.star)}ดาวเดียวกันในฐาน ๕–๙</span><span>แตะเลขฐาน ๑–๓ · ๘–๙ เพื่ออ่าน · แตะซ้ำเพื่อปิด</span></div>
+    <div class="tapv" style="display:none"></div></div>
     <div class="vxsteps"><span>① ตั้งดวง: ยามอัฐกาล (ดาว${esc(P[ch.yamLord].n)}) เป็นวัน · วัน${esc(DAYS[ch.dayIdx])} เป็นเดือน · เดือน ${TH((snap.lunar || {}).month || ch.rows.month[0])} เป็นปี</span><span>② ช่วง ๑๐ นาทีที่ ${TH(SUB9.curIdx + 1)} ในยาม → นับบนแถวบน ได้ดาว ${TH(YW.star)} (กรอบประ)</span><span>③ ${esc(LAYER_TH[YW.layer])} (๓๐ นาทีที่ ${TH(YW.layer + 1)}) → หาดาว ${TH(YW.star)} ใน${esc(LROW_TH[YW.layer])} = จุดพยากรณ์ (ช่องทึบ)</span></div>
     <details class="akd"><summary>ถามเรื่องคนอื่น / สิ่งของ · ปรับเวลา</summary><div class="akn">ถามเรื่องคนหรือสัตว์ ใช้อักษรตัวหลังของชื่อ · สิ่งของ ทีม สโมสร ใช้อักษรตัวหน้า แล้วเทียบทักษา ๑|๒|๓ / ๖|−|๔ / ๘|๕|๗ (ตก ๘ ราหู ใช้ ๔ พุธ) · คนต่างประเทศโทรมา ต่างกัน ๑ ชม. ปรับ ๑ นาที · มารอเราอยู่ก่อน รอ ๑ ชม. ถอย ๑๐ นาที</div></details></div>`;
   const ydCard = `<div class="vx">
@@ -3190,7 +3253,8 @@ function dashboardHTML(snap) {
       return `<div class="stdd"><b>เดือน ${esc(ST_MON_Y[x.m])}</b> <span>(${esc(x.c.house)})</span> ${kd.length ? `วัน${kd.map(y => esc(ST_DAY_Y[y.d])).join(" ")} <small>(${kd.map(y => esc(y.c.house)).join(" · ")})</small>` : "ไม่พบวันเคราะห์เด่น"}</div>`; }).join("");
     return TH(`<div class="stm">${r.map(x => `<i class="${x.c.kh ? "kh" : ""}${x.nx ? " nx" : ""}"><b>${esc(ST_MON_Y[x.m])}</b><small>${esc(x.c.house)}</small></i>`).join("")}</div>${kh.length ? `<div class="stl2">วันเคราะห์ในเดือนเคราะห์ <small>(นับวัน${esc(ST_DAY_Y[ST_D0])}ที่ถาม จากตำแหน่งของเดือนนั้น)</small></div>${dd}` : `<div class="stdd">ไม่พบเดือนเคราะห์ในรอบ ๑๒ เดือน</div>`}`); };
   const ST_JS = JSON.stringify({ c: STC, pw: ST_PW_Y, rows: [STR.day, STR.month, STR.year],
-    cells: [...Array(21)].map((_, i) => { const x = stCellY(STR, B59, i), sv = stSevY(x); return { h: x.house, n: x.n, p: x.pair, s: x.sum, sn: sumName(x.sum), hv: x.heavy.join(" "), lv: sv.lv, t: sv.t, d: TH(sv.d), mh: stMonH(i) }; }),
+    cells: [...Array(21)].map((_, i) => { const x = stCellY(STR, B59, i), sv = stSevY(x); return { h: x.house, n: x.n, p: x.pair, s: x.sum, sn: sumName(x.sum), hv: x.heavy.join(" "), lv: sv.lv, t: sv.t, d: TH(sv.d), mh: stMonH(i), k: stKeyY(x), hm: HOUSE_MEAN[x.house] || "", tp: TOPICS.filter(tp => tp.cells && tp.cells.some(([r, h]) => r === x.row && h === x.house)).map(tp => tp.ic + " " + tp.k) }; }),
+    gen: ST_GEN_Y, kw: ST_KW_Y, hy: ST_HEAVY_Y, hg: T2H.g,
     pn: Object.fromEntries([1, 2, 3, 4, 5, 6, 7].map(n => [n, P[n].n])), org: ST_ORGAN_Y, rw: ["แถววัน (ฐาน ๑)", "แถวเดือน (ฐาน ๒)", "แถวปี (ฐาน ๓)"], rg: ST_REGION_Y }).replace(/</g, "\\u003c");
   const stCard = `<div class="vx" id="stx">
     <div class="vxh"><span class="vxi">🕯️</span><div><b>พยากรณ์ไส้เทียน</b><small>ขึ้นลงของดวง · เจ็บไข้ · เดือน/วันเคราะห์ · ใช้เมื่อมีเหตุ เช่น เจ็บป่วยเข้าโรงพยาบาล อุบัติเหตุ หรือตรวจแล้วยังตัดสินไม่ได้</small></div></div>
@@ -3199,7 +3263,11 @@ function dashboardHTML(snap) {
     <div id="stO"></div>
     <div class="refonly">ตำราชั้น ๑ ฉบับปรับปรุง หน้า ๔๒๕–๔๒๘ · ตำราให้พิจารณาให้รอบคอบก่อนออกคำพยากรณ์ · ไม่ใช่การวินิจฉัยทางการแพทย์</div></div>`;
   [ "M1" ].forEach(refTag);
-  const vxBox = `<div class="vxw"><div class="tqsec">วิชาเสริม ๓ ตัว · ตำราชั้น ๑ หน้า ๔๒๐–๔๓๓ <span class="nb">ไม่คิดคะแนน</span></div>${ywCard}${ydCard}${stCard}</div>`;
+  const vxCard = (c, h) => `<div class="card mn vxk">${c.replace('<div class="vx"', '<div class="vx vxin"')}</div>`;
+  const vxPane = `<div class="card hero"><div class="h">สัตตวิเศษ <span class="hsub">วิชาเสริม ๓ ตัว · ตำราชั้น ๑ หน้า ๔๒๐–๔๓๓ · ไม่คิดคะแนน</span></div><div class="akn">ยามวิเศษ ๗ ตัว ๙ ฐาน · ยามตัดสินดวง · พยากรณ์ไส้เทียน · ใช้ผังสัตตเลขปริเฉทของยามที่ถามแทนดวงกำเนิด</div></div>
+${vxCard(ywCard)}
+${vxCard(ydCard)}
+${vxCard(stCard)}`;
   // คำอ่านข้ามหมวด: คู่ดาวของตัวผู้ถาม · ข้อตำรารองที่ไม่เข้าเรื่องเดียว (แยกตามหมวดของข้อ) · หลักอ่านทั่วไป · เกร็ดทั่วไป
   const SELF_ENT = S9_ENT.filter(e => !s9TopicsOf(e).length);
   const restByTg = {}; SECR.rest.forEach(h => (restByTg[h.tg] = restByTg[h.tg] || []).push(h));
@@ -3315,7 +3383,6 @@ function dashboardHTML(snap) {
     <div class="tpw">${Object.keys(TCAT_TH).map((c, j) => `<input type="radio" name="tpf" id="tpf-${c}" class="tpr"${j === 0 ? " checked" : ""}>`).join("")}
       <div class="tpf">${Object.keys(TCAT_TH).map(c => `<label for="tpf-${c}">${TCAT_TH[c]} <em>(${TH(c === "all" ? TT.length : TT.filter(s => catOf(s.tp.k) === c).length)})</em></label>`).join("")}</div>
       <div class="tpl">${Object.keys(TCAT).map(catH).join("")}</div></div>
-    ${vxBox}
     <details class="akd"><summary>วิธีอ่าน</summary><div class="akn">ใช้ได้กับเรื่องของใครก็ได้ที่ถามถึง · จุดซ้าย = ${SYS.base} (ผลหลักของยาม + ส่วนเสริมของเรื่อง ไม่พลิกผล) · จุดขวา = ${SYS.t2} (เรือนของเรื่อง ภาค ๑ หน้า ๑๑๓–๑๑๔) · แตะเรื่องเพื่อดูรายละเอียดและวงเรือนในตาราง · แตะชิปเรื่องเด่นเพื่อเปิดหมวดและเรื่องนั้น</div></details>
     ${refCatalogBox()}</div>`;
   const tl = yamTimeline(snap).map(y => `<div class="yr${y.now ? " now" : ""}">
@@ -3910,6 +3977,21 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
 .stm i.kh{background:color-mix(in srgb,var(--bad) 24%,var(--card));color:var(--tx)}.stm i.nx{border-style:dashed;border-color:var(--line)}.stm small{font-size:calc(9px*var(--fs));color:var(--sub);white-space:nowrap;overflow:hidden;max-width:100%}
 .stdd{font-size:var(--t4);margin:4px 0;line-height:1.5}.stdd span,.stdd small{color:var(--sub)}
 .stst{display:flex;flex-direction:column;gap:5px;font-size:var(--t4);line-height:1.5;margin-top:6px}
+
+/* v3.10.9 สัตตวิเศษ · ตารางยามวิเศษขนาดเดียวกับตารางสัตตเลข · ผังไส้เทียน */
+.vxk .vx.vxin{background:transparent;padding:0;margin:0}
+.ovh{font-size:var(--t4);font-weight:800;color:var(--sub);margin:18px 2px 6px;letter-spacing:.2px}
+#ywc{margin:10px 0 8px}
+.cell.seg{outline:2px dashed var(--gold);outline-offset:-3px}
+.lgm .cell.seg{outline-offset:-3px}
+.stgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:6px;row-gap:6px;margin:4px 0 4px 17px}
+.stgh{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:6px;margin:0 0 2px 17px}.stgh span{text-align:center;font-size:var(--t5);color:var(--sub)}
+.stgrid .cell.stx{opacity:.28}.stgrid .cell.stx0{background:transparent}
+.stgrid .cell.t2g small{font-size:var(--nm)}
+.stres .stbk{font-size:var(--t5)}.stres .stq{font-size:var(--t4);color:var(--tx)}
+
+.stkv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;margin:6px 0 2px}.stkv dt{font-size:var(--t5);font-weight:800;color:var(--sub);padding-top:2px;white-space:nowrap}.stkv dd{margin:0;font-size:var(--t3);line-height:1.5;color:var(--tx)}
+.stkv .stfo{font-weight:700;color:var(--gold);font-size:var(--t4)}
 </style></head><body class="fs${FS}"><div class="wrap">
 
 <div class="top"><div class="brand">${iconSVG(ch.yamNo)}<span>${APP}</span></div><div class="pill ${vS}" id="pill">${esc(S.agree.short)}</div></div>
@@ -3923,7 +4005,7 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
   ${warn}
 </div>
 
-<nav class="ytabs" role="tablist"><a href="#" data-tab="0" class="on" role="tab">ภาพรวม</a><a href="#" data-tab="1" role="tab">สัตตเลข</a><a href="#" data-tab="2" role="tab">ยามอัฐกาล</a><a href="#" data-tab="3" role="tab">สัตตาภิธรรม</a></nav>
+<nav class="ytabs" role="tablist"><a href="#" data-tab="0" class="on" role="tab">ภาพรวม</a><a href="#" data-tab="1" role="tab">สัตตเลข</a><a href="#" data-tab="2" role="tab">ยามอัฐกาล</a><a href="#" data-tab="3" role="tab">สัตตวิเศษ</a><a href="#" data-tab="4" role="tab">สัตตาภิธรรม</a></nav>
 <section class="ypane on" data-pane="0">
 <div class="card hero" id="sumc"><div class="h">ภาพรวม</div>
   <p class="t">${esc(M.title)}</p>
@@ -3943,20 +4025,23 @@ details.s7c>summary{cursor:pointer;list-style:none}details.s7c:not([open]){paddi
   <div class="leg"><span>จุด ๓ ดวง = ผล${SYS.base} ยามต้น · กลาง · ปลาย</span><span><i style="background:var(--good)"></i>คุณ</span><span><i style="background:var(--mid)"></i>กลาง</span><span><i style="background:var(--bad)"></i>โทษ</span><span>★ ช่วงดีของยาม</span></div>
 </div>
 
+<div class="ovh">ภาพรวมแต่ละศาสตร์</div>
+${ovT2}
+
+${ovBase}
+
+${S6MV ? S6O.ov : ""}
+
 ${hist ? `<div class="card mn"><div class="h">ประวัติการจับยาม</div>${hist}</div>` : ""}
 </section>
 
 <section class="ypane" data-pane="1">
-${ovT2}
-
 ${t2Card}
 
 ${topicCard}
 </section>
 
 <section class="ypane" data-pane="2">
-${ovBase}
-
 ${lagCard}
 
 ${tkCard}
@@ -3965,7 +4050,11 @@ ${yamSecCard}
 </section>
 
 <section class="ypane" data-pane="3">
-${S6O.ov}
+${vxPane}
+</section>
+
+<section class="ypane" data-pane="4">
+${S6MV ? "" : S6O.ov}
 ${S6O.day}
 ${S6O.yam}
 ${S6O.yu || ""}
@@ -3980,7 +4069,7 @@ ${S6O.yu || ""}
 <script>
 (function(){var t=document.querySelector(".thm");if(t&&t.getAttribute("data-th")==="auto"&&window.matchMedia){var d=matchMedia("(prefers-color-scheme: dark)").matches,a=t.querySelectorAll("a");for(var i=0;i<a.length;i++)a[i].classList.toggle("on",a[i].getAttribute("data-m")===(d?"dark":"light"));}})();
 window.YTAB=0;
-function showTab(n){n=+n||0;if(n<0||n>3)n=0;window.YTAB=n;
+function showTab(n){n=+n||0;if(n<0||n>4)n=0;window.YTAB=n;
   var a=document.querySelectorAll(".ytabs a"),p=document.querySelectorAll(".ypane");
   for(var i=0;i<a.length;i++){var on=+a[i].getAttribute("data-tab")===n;a[i].classList.toggle("on",on);a[i].setAttribute("aria-selected",on?"true":"false");}
   for(var j=0;j<p.length;j++)p[j].classList.toggle("on",+p[j].getAttribute("data-pane")===n);}
@@ -4033,7 +4122,7 @@ function showTab(n){n=+n||0;if(n<0||n>3)n=0;window.YTAB=n;
   var js=document.querySelectorAll(".tqj");
   for(var k=0;k<js.length;k++)js[k].addEventListener("click",function(){
     var i=+this.getAttribute("data-i"),t=document.querySelector('.tq[data-i="'+i+'"]');if(!t)return;
-    if(!t.offsetParent){var ra=document.getElementById("tpf-all");if(ra)ra.checked=true;}var g=t.closest("details");if(g)g.open=true;if(curT!==i)q(".tqh",t).click();t.scrollIntoView({block:"start",behavior:"smooth"});
+    var pz=t.closest(".ypane");if(pz&&!pz.classList.contains("on")&&window.showTab)showTab(pz.getAttribute("data-pane"));if(!t.offsetParent){var ra=document.getElementById("tpf-all");if(ra)ra.checked=true;}var g=t.closest("details");if(g)g.open=true;if(curT!==i)q(".tqh",t).click();t.scrollIntoView({block:"start",behavior:"smooth"});
   });
   var hs=document.querySelectorAll(".tqh");
   for(var k=0;k<hs.length;k++)hs[k].addEventListener("click",function(){
@@ -4064,31 +4153,50 @@ function showTab(n){n=+n||0;if(n<0||n>3)n=0;window.YTAB=n;
   var js=document.querySelectorAll(".tqj"),fa=document.getElementById("tpf-all");
   for(var k=0;k<js.length;k++)js[k].addEventListener("click",function(){if(fa)fa.checked=true;},true);
   if(!O)return;
-  function cell(v,c){return '<i class="'+(c||"")+'">'+T(v)+'</i>';}
-  function draw(n){n=Math.max(1,Math.min(999,Math.floor(+n)||1));N.textContent=T(n);
+  function cell(v,c,s){return '<div class="cell tc t2g p'+v+(c?" "+c:"")+'" style="height:'+D.hg+'px"><b>'+T(v)+'</b>'+(s?'<small>'+s+'</small>':'')+'</div>';}
+  var last=1;
+  function draw(n){n=Math.max(1,Math.min(999,Math.floor(+n)||1));last=n;N.textContent=T(n);
     var r9=n%9||9,ld=D.c[r9-1],b=[],i;for(i=0;i<7;i++)b.push((ld-1+i)%7+1);
     var sp=[b[0],b[2],b[5]],pw=n+D.pw[sp[0]]+D.pw[sp[1]]+D.pw[sp[2]],r7=pw*3%7,br=r7===0,st=r7||7;
     var ri=Math.floor((n%21)/7),col=D.rows[ri].indexOf(st),a=D.cells[ri*7+col];
     var lv=br?-2:a.lv,tt=br?"ขาดดวงชะตา":a.t,dd=br?"หารแล้วเศษ ๐ ตำราถือว่าขาดดวงชะตา ต้องพิจารณาให้รอบคอบก่อนออกคำพยากรณ์":a.d;
     var cls=lv>0?"good":lv<-1?"bad":lv<0?"warn":"mid",rg=["ต้นเทียน","กลางเทียน","โคนเทียน"],cd="";
-    for(var g=0;g<3;g++){cd+='<div class="stg"><em>'+rg[g]+'</em>';for(i=g*3;i<g*3+3;i++)cd+='<i class="stc'+(i===r9-1?" on":"")+'">'+T(D.c[i])+'<small>'+T(i+1)+'</small></i>';cd+='</div>';}
-    var fg='<div class="stf"><span></span>'+cell(b[0],"sp")+'<span></span>'+cell(b[1])+cell(b[2],"sp")+cell(b[3])+cell(b[4])+cell(b[5],"sp")+cell(b[6])+'</div>';
+    var cols=[0,2,5];for(var rr=0;rr<3;rr++)for(var cc=0;cc<7;cc++){var ci=cols.indexOf(cc),ix=ci*3+rr;cd+=ci<0?'<div class="cell tc stx" style="height:'+D.hg+'px"><b>'+T(D.rows[rr][cc])+'</b></div>':cell(D.c[ix],(ix===r9-1?"lag":"")+(rr===0?" stt":""),T(ix+1));}
+    var hd='<div class="stgh">'+[0,1,2,3,4,5,6].map(function(c){var ci=cols.indexOf(c);return '<span>'+(ci<0?"":rg[ci])+'</span>';}).join("")+'</div>';
+    var em='<div class="cell stx0" style="height:'+D.hg+'px"></div>',fg='<div class="stgrid">'+em+em+em+cell(b[0],"ly")+em+em+em+em+em+cell(b[1])+cell(b[2],"ly")+cell(b[3])+em+em+em+em+cell(b[4])+cell(b[5],"ly")+cell(b[6])+em+em+'</div>';
     var pn=function(x){return "ดาว"+D.pn[x]+" ("+T(x)+")";};
     var stp=['① เล่มเทียน: ยกหลัก ๑ ๓ ๖ ของผัง (แถวกลางแนวตั้งของรูปร่างดวง) ได้ ๙ ตัว '+D.c.map(T).join(" "),
       '② เลขตั้ง '+T(n)+' ÷ ๙ เศษ '+T(r9)+' → นับจากต้นเทียนลงมา ตก'+D.rg[Math.floor((r9-1)/3)]+' เลข '+T(ld),
       '③ ตั้งเลข '+T(ld)+' เป็นรูปร่างตัวคน · แถวกลางแนวตั้ง '+sp.map(T).join(" "),
       '④ รวมกำลัง: เลขตั้ง '+T(n)+' + '+sp.map(function(x){return D.pn[x]+" "+T(D.pw[x]);}).join(" + ")+' = '+T(pw),
       '⑤ '+T(pw)+' × ๓ = '+T(pw*3)+' ÷ ๗ เศษ '+T(r7)+(br?' = ขาดดวงชะตา':' → '+pn(st)),
-      '⑥ เลขตั้งอยู่'+D.rw[ri]+' → '+pn(st)+' ตก'+a.h+(a.p===a.n?' ย้ำตัวเอง':' ย้ำ '+T(a.p))+' · ฐาน '+T(a.s)+' '+a.sn+(a.hv?' · ชนเสีย '+a.hv:' · ไม่ชนภพเสีย'),
-      '⑦ อวัยวะ (ตารางอวัยวะ น.๔๒๗): '+D.pn[st]+' – '+D.org[st]+(a.p!==st?' · ดาวคู่'+D.pn[a.p]+' – '+D.org[a.p]:'')];
-    O.innerHTML='<div class="stres '+cls+'"><b>'+tt+'</b><p>'+dd+'</p><p>เศษ '+T(r7)+(br?'':' · '+pn(st))+' · ตก'+a.h+' · ฐาน '+T(a.s)+'</p></div>'+
-      '<div class="stv"><div><div class="stl2">เล่มเทียน</div><div class="stcd">'+cd+'</div></div><div><div class="stl2">รูปร่างตัวคน</div>'+fg+'</div></div>'+
-      '<div class="stl2">เดือนเคราะห์ <small>(นับเดือนที่ถามจากตำแหน่งที่เศษตก · สีแดง = ชนเสียและฐานไม่ดี · กรอบประ = ข้ามไปรอบถัดไป)</small></div>'+a.mh+
+      br?'⑥ เศษ ๐ ไม่มีดาว → ขาดดวงชะตา ไม่อ่านภพ':'⑥ เลขตั้งอยู่'+D.rw[ri]+' → '+pn(st)+' ตก'+a.h+(a.p===a.n?' ย้ำตัวเอง':' ย้ำ '+T(a.p))+' · ฐาน '+T(a.s)+' '+a.sn+(a.hv?' · ชนเสีย '+a.hv:' · ไม่ชนภพเสีย'),
+      br?'⑦ ขาดดวงชะตา ไม่อ่านอวัยวะ':'⑦ อวัยวะ (ตารางอวัยวะ น.๔๒๗ · ใช้เมื่อถามเรื่องเจ็บไข้): '+D.pn[st]+' – '+D.org[st]+(a.p!==st?' · ดาวคู่'+D.pn[a.p]+' – '+D.org[a.p]:'')];
+    var G=D.gen[br?"broken":a.k],K=D.kw[a.h]||{k:a.h,g:"",b:""},hv=(a.hv||"").split(" ").filter(function(x){return x&&x!==a.h&&D.hy.indexOf(x)>=0;}).slice(0,2),
+      sh=function(x){return D.kw[x]?D.kw[x].k.split(" ")[0]:x;},hs=hv.length?hv.map(sh).join("และ"):sh(a.h),
+      cy=Math.floor((n-1)/63),pk=function(L,s){return L[(cy+s)%L.length];},fill=function(s){return s.replace("{g}",K.g).replace("{b}",K.b).replace("{hs}",hs).replace(/\\s+/g," ").trim();};
+    var hk=hv.map(sh).join(" "),lk=br?"broken":a.k,
+      foc=lk==="clear"?'จุดหนุน: '+K.k:lk==="hina"||lk==="heavy"?'จุดที่ต้องระวัง: '+K.k:lk==="bend"?'จุดหนุน: '+K.k+(hk?' · จุดที่ต้องระวัง: '+hk:''):lk==="warn"?'จุดที่ต้องระวัง: '+(hk?hk+' · ':'')+K.k:'';
+    O.innerHTML='<div class="stsub">ถามถึงตอนนี้ อ่าน “ตอนนี้” · นึกเรื่องใดไว้ในใจ อ่าน “เรื่องที่ถาม” ✎</div>'+
+      '<div class="stres '+cls+'"><b>'+G.t+'</b><dl class="stkv"><dt>ตอนนี้</dt><dd>'+fill(pk(G.now,0))+(foc?' · <b class="stfo">'+foc+'</b>':'')+'</dd><dt>เรื่องที่ถาม</dt><dd>'+fill(pk(G.q,1))+'</dd><dt>ควรทำ ✎</dt><dd>'+pk(G.adv,2)+'</dd></dl>'+
+      '<p class="stbk">ถ้าถามเรื่องเจ็บไข้ ตำราว่า: '+tt+' – '+dd+'</p>'+
+      '<p>'+(br?'เศษ ๐ · ขาดดวงชะตา':'เศษ '+T(r7)+' · '+pn(st)+' · ตก'+a.h+' · ฐาน '+T(a.s))+'</p></div>'+
+      '<div class="stl2">เล่มเทียน <small>(หลัก ๑ ๓ ๖ ของผัง · ทอง = ตำแหน่งเลขตั้ง ÷ ๙ เศษ '+T(r9)+')</small></div>'+hd+'<div class="stgrid">'+cd+'</div>'+
+      '<div class="stl2">รูปร่างตัวคน <small>(กรอบทอง = แถวกลางแนวตั้ง)</small></div>'+fg+
+
+      (br?'<div class="stl2">เดือนเคราะห์</div><div class="stdd">ขาดดวงชะตา ยังไม่นับเดือนเคราะห์ · ตั้งเลขใหม่</div>':'<div class="stl2">เดือนเคราะห์ของเรื่องที่นึกไว้ <small>(นับเดือนที่ถามจากตำแหน่งที่เศษตก · สีแดง = ชนเสียและฐานไม่ดี · กรอบประ = ข้ามไปรอบถัดไป)</small></div>'+a.mh)+
       '<details class="akd"><summary>วิธีคิด ①–⑦</summary><div class="stst">'+stp.map(function(s){return '<span>'+s+'</span>';}).join("")+'</div></details>';
   }
   B.addEventListener("click",function(){I.value="";draw(1+Math.floor(Math.random()*99));});
   I.addEventListener("input",function(){if(I.value!=="")draw(I.value);});
   draw(1+Math.floor(Math.random()*99));
+})();
+(function(){var TP=${YWTAPJS},box=document.getElementById("ywc");if(!box)return;var tt=box.querySelector(".t2t"),v=box.querySelector(".tapv"),cur=null;
+  function un(){cur=null;tt.classList.remove("tapping");var c=box.querySelectorAll(".tc");for(var k=0;k<c.length;k++)c[k].classList.remove("rp","rb","rpf");v.style.display="none";}
+  tt.addEventListener("click",function(e){var t=e.target;while(t&&t!==tt&&!(t.classList&&t.classList.contains("tap")))t=t.parentNode;if(!t||t===tt)return;
+    var id=t.getAttribute("data-c");if(cur===id||!TP[id]){un();return;}un();cur=id;var d=TP[id];tt.classList.add("tapping");
+    var c=box.querySelectorAll(".tc");for(var k=0;k<c.length;k++){var x=c[k].getAttribute("data-c");if(d.p.indexOf(x)>=0)c[k].classList.add("rp");if(d.b.indexOf(x)>=0)c[k].classList.add("rb");}
+    t.classList.add("rpf");v.innerHTML=d.h;v.style.display="";});
 })();
 </script></body></html>`;
   const htmlF = refFill(html);
