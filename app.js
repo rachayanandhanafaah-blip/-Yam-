@@ -1,10 +1,7 @@
 // Yam7 PWA · ตัวควบคุมหน้าเว็บ: แสดง dashboardHTML ใน iframe · รับลิงก์ yam:// · เมนูแบบเว็บ · ติดตั้ง/อัปเดต
 (function (g) {
   "use strict";
-  // ข้อความที่ใช้กับ Scriptable เท่านั้น → ปรับให้เข้ากับเว็บ (ไม่แตะผลคำนวณ)
-  const webFix = h => h
-    .replace(/<div class="lnk" style="margin-top:-4px">จับยามใหม่แล้ว ปิดหน้านี้ \(Close\)[^<]*<\/div>/, "")
-    .replace("⚙️ เมนู / ตั้งค่าปฏิทิน (แตะแล้วกด Close)", "⚙️ เมนู / ตั้งค่า");
+  const webFix = h => h;
   const st = () => readJSON(F_SETTINGS) || {};
   // v7.9.6 โหมดมืด/สว่าง: ตัวหน้าเว็บ (หน้าโหลด เมนู) ตามค่าเดียวกับหน้าแอปใน iframe
   const applyTheme = () => { try { const t = themeSet(); if (t === "auto") g.document.documentElement.removeAttribute("data-theme"); else g.document.documentElement.setAttribute("data-theme", t); } catch (e) {} };
@@ -52,7 +49,7 @@
     if (u.indexOf("yam://refresh") === 0) refresh();
     else if (u.indexOf("yam://t2mode") === 0) { setSt({ t2Mode: normT2M(st().t2Mode) === "24" ? "12" : "24" }); refresh(); }
     else if (u.indexOf("yam://fsz") === 0) { const m = /[?&]l=(\d)/.exec(u); setSt({ fontLevel: normFS(m ? m[1] : 1) }); if (cur) render(cur, curTab(), true); }
-    else if (u.indexOf("yam://theme") === 0) { const m = /[?&]m=(\w+)/.exec(u); setSt({ theme: normTM(m ? m[1] : "auto") }); applyTheme(); if (cur) render(cur, curTab(), true); }
+    else if (u.indexOf("yam://theme") === 0) { const m = /[?&]m=(\w+)/.exec(u); let nt; if (m) nt = normTM(m[1]); else { const sm = /[?&]sys=(\w+)/.exec(u), curT = themeSet(), eff = curT === "auto" ? (sm && sm[1] === "light" ? "light" : "dark") : curT; nt = eff === "dark" ? "light" : "dark"; } setSt({ theme: nt }); applyTheme(); if (cur) render(cur, curTab(), true); }
     else if (u.indexOf("yam://menu") === 0) openMenu();
   }
 
@@ -101,7 +98,7 @@ ${installEvt ? `<button class="it" data-a="install">📲 ติดตั้ง�
         `จันทรคติ: ตารางในตัว ${LUN_RANGE}`,
         "", "ต่างจากแอป Scriptable:",
         "• ไม่มีวิเจ็ตและคำสั่งลัด · ใช้ “ข้อความเต็ม” คัดลอกหรือแชร์แทน",
-        "• อ่านปฏิทินในเครื่องไม่ได้ ฤกษ์พรหมประสิทธิ์และทิศพระกาฬจรจึงใช้ตาราง CSV ในตัว (ป้าย อัตถรจนา)",
+        "• อ่านปฏิทินในเครื่องไม่ได้ ฤกษ์พรหมประสิทธิ์และทิศพระกาฬจรจึงใช้ตาราง CSV ในตัว",
         "• ตั้งค่าและประวัติเก็บในเบราว์เซอร์ของเครื่องนี้เท่านั้น",
         "", "สูตรและคะแนนเป็นชุดเดียวกับ Scriptable รุ่นเดียวกัน"].join("\n"))
     };
