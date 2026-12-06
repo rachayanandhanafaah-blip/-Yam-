@@ -4,7 +4,8 @@
   const webFix = h => h;
   const st = () => readJSON(F_SETTINGS) || {};
   // v7.9.6 โหมดมืด/สว่าง: ตัวหน้าเว็บ (หน้าโหลด เมนู) ตามค่าเดียวกับหน้าแอปใน iframe
-  const applyTheme = () => { try { const t = themeSet(); if (t === "auto") g.document.documentElement.removeAttribute("data-theme"); else g.document.documentElement.setAttribute("data-theme", t); } catch (e) {} };
+  const applyTheme = () => { try { const t = themeSet(), d = g.document, r = d.documentElement; if (t === "auto") r.removeAttribute("data-theme"); else r.setAttribute("data-theme", t); const dk = t === "dark" || (t === "auto" && !(g.matchMedia && g.matchMedia("(prefers-color-scheme: light)").matches)); const tc = d.getElementById("tc"); if (tc) tc.setAttribute("content", dk ? "#16213e" : "#f8f5ee"); r.style.colorScheme = dk ? "dark" : "light"; } catch (e) {} };
+  try { if (g.matchMedia) g.matchMedia("(prefers-color-scheme: light)").addEventListener("change", applyTheme); } catch (e) {}
   const setSt = o => writeJSON(F_SETTINGS, Object.assign(st(), o));
   const escH = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   g.Y7W = { webFix };
