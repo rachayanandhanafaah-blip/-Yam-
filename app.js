@@ -49,7 +49,7 @@
     ev.preventDefault(); ev.stopPropagation();
     if (u.indexOf("yam://refresh") === 0) refresh();
     else if (u.indexOf("yam://t2mode") === 0) { setSt({ t2Mode: normT2M(st().t2Mode) === "24" ? "12" : "24" }); refresh(); }
-    else if (u.indexOf("yam://fsz") === 0) { const m = /[?&]l=(\d)/.exec(u); setSt({ fontLevel: normFS(m ? m[1] : 1) }); if (cur) render(cur, curTab(), true); }
+    else if (u.indexOf("yam://fsz") === 0) { const m = /[?&]l=(\d)/.exec(u); setSt({ fontLevel: m ? normFS(m[1]) : (fsSet() + 1) % 3 }); if (cur) render(cur, curTab(), true); }
     else if (u.indexOf("yam://theme") === 0) { const m = /[?&]m=(\w+)/.exec(u); let nt; if (m) nt = normTM(m[1]); else { const sm = /[?&]sys=(\w+)/.exec(u), curT = themeSet(), eff = curT === "auto" ? (sm && sm[1] === "light" ? "light" : "dark") : curT; nt = eff === "dark" ? "light" : "dark"; } setSt({ theme: nt }); applyTheme(); if (cur) render(cur, curTab(), true); }
     else if (u.indexOf("yam://menu") === 0) openMenu();
   }

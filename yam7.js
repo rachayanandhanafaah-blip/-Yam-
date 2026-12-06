@@ -2687,7 +2687,7 @@ function dashboardHTML(snap) {
 --e1:#e3a57a;--e2:#f0cf8a;--e3:#b4e2ff;--e4:#9cc4ff}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg3)}
-body{margin:0;padding:0;min-height:100vh;color:var(--tx);font-family:-apple-system,"Thonburi","Sarabun",sans-serif;-webkit-text-size-adjust:100%;background:linear-gradient(180deg,var(--bg1) 0,var(--bg2) 340px,var(--bg3) 100%) no-repeat var(--bg3);background-attachment:fixed}
+body{margin:0;padding:0;min-height:100vh;min-height:100lvh;color:var(--tx);font-family:-apple-system,"Thonburi","Sarabun",sans-serif;-webkit-text-size-adjust:100%;background:linear-gradient(180deg,var(--bg1) 0,var(--bg2) 340px,var(--bg3) 100%) no-repeat var(--bg3);background-attachment:fixed}
 .wrap{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 28px)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .brand{font-size:calc(17px*var(--fs));font-weight:800;color:var(--gold);display:flex;align-items:center;gap:9px}.brand svg{width:30px;height:30px;flex:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
@@ -2994,7 +2994,6 @@ html,body{max-width:100%;overflow-x:hidden}
 #sumc .dt.now{box-shadow:0 0 0 3px rgba(var(--gr),.18),0 0 10px rgba(var(--gr),.55)}
 .tg.good{background:color-mix(in srgb,var(--good) 16%,transparent)}.tg.bad{background:color-mix(in srgb,var(--bad) 14%,transparent)}.tg.mid{background:color-mix(in srgb,var(--mid) 16%,transparent)}
 .tp.on{color:var(--ongold)}
-body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top);pointer-events:none;z-index:99;background:linear-gradient(180deg,rgba(38,36,31,.38),rgba(38,36,31,0))}
 .t2t.tapping .cell:not(.rp):not(.rb){opacity:.45;filter:saturate(.5)}
 </style><style>
 /* ===== v7.6.3 การ์ดภาพรวมกระชับ (แบบ ข): ลดหัว/ระยะห่าง ตัดเส้นคั่นแถวล่าง · ตัวหนังสือไม่ต่ำกว่า ๑๐px (รอง) / ๑๓.๕px (หลัก) ===== */
@@ -3036,11 +3035,9 @@ body.fs2{--fs:1.2;--num:25px;--circ:34px;--nm:10.5px}
 .m1r{display:flex;align-items:center;justify-content:space-between;gap:6px 8px;flex-wrap:wrap}
 .m1r .m1{flex:1 1 auto;min-width:0}
 .ctl{display:inline-flex;gap:6px;flex:none;margin-left:auto}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.seg a{display:flex;align-items:center;justify-content:center;width:31px;height:28px;text-decoration:none;color:var(--sub);font-weight:800;line-height:1;border-left:1px solid var(--line)}
-.seg a:first-child{border-left:0}
-.seg a.on{background:var(--gold);color:var(--ongold)}
-.fsz a:nth-child(1){font-size:11px}.fsz a:nth-child(2){font-size:14px}.fsz a:nth-child(3){font-size:17px}
+.font-select{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.font-select a{margin:0;display:grid;place-items:center;min-width:25px;min-height:26px;padding:0;line-height:1;border:0;background:var(--tile);color:var(--tx);font-weight:700;text-decoration:none}
+.font-select .fs-0{font-size:11px}.font-select .fs-1{font-size:14px}.font-select .fs-2{font-size:17px}
 .thbtn{display:inline-flex;align-items:center;justify-content:center;padding:4px 7px;font-size:16px;line-height:1;text-decoration:none;color:var(--tx)}
 .thbtn .ic-d{display:none}@media(prefers-color-scheme:dark){.thbtn .ic-l{display:none}.thbtn .ic-d{display:inline}}
 /* ===== v7.8.0 แท็บ ๓ หน้า + ตารางสัตตาภิธรรม ===== */
@@ -3159,7 +3156,7 @@ body.fs2{--fs:1.2;--num:25px;--circ:34px;--nm:10.5px}
 
 <div class="top"><div class="brand">${iconSVG(ch.yamNo)}<span>${APP}</span></div><div class="pill ${vS}" id="pill">${esc(S.agree.short)}</div></div>
 <div class="meta">
-  <div class="m1r"><div class="m1">${esc(dateText)} · ${hm(when)} น.${snap.source === "manual-time" ? " ✍️" : ""}</div><div class="ctl"><a class="thbtn" href="yam://theme" title="โหมดสี มืด/สว่าง" aria-label="โหมดสี มืด/สว่าง" onclick="this.href='yam://theme?sys='+(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')">${({ dark: "🌙", light: "☀️" })[TM] || `<span class="ic-l">☀️</span><span class="ic-d">🌙</span>`}</a><div class="seg fsz" role="group" aria-label="ขนาดตัวอักษร">${[0, 1, 2].map(n => `<a href="yam://fsz?l=${n}" class="${n === FS ? "on" : ""}" aria-label="ขนาด${FS_TH[n]}">ก</a>`).join("")}</div></div></div>
+  <div class="m1r"><div class="m1">${esc(dateText)} · ${hm(when)} น.${snap.source === "manual-time" ? " ✍️" : ""}</div><div class="ctl"><a class="thbtn" href="yam://theme" title="โหมดสี มืด/สว่าง" aria-label="โหมดสี มืด/สว่าง" onclick="this.href='yam://theme?sys='+(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')">${({ dark: "🌙", light: "☀️" })[TM] || `<span class="ic-l">☀️</span><span class="ic-d">🌙</span>`}</a><span class="font-select"><a href="yam://fsz" class="fs-${FS}" title="ขนาดตัวอักษร: ${FS_TH[FS]} (แตะเพื่อเปลี่ยน)" aria-label="ขนาดตัวอักษร${FS_TH[FS]} แตะเพื่อเปลี่ยน">ก</a></span></div></div>
   <div class="m2"><span class="moon">${moonEmoji(L)}</span><span>${esc(L.label || "")}</span><span>· ปี${esc(NAKSAT[ch.naksat - 1])}</span><span>· ${esc(dayTxt)}</span>${L.wanPhra ? `<span class="tag">วันพระ</span>` : ""}<span class="tag${srcWarn ? " w" : ""}">${esc(srcMap[L.source] || L.source || "")}</span></div>
   ${EXr.map(x => `<div class="m3">🌟 ฤกษ์พรหมประสิทธิ์: <b>${esc(x.text)}</b> ${"⭐".repeat(x.stars)}${x.note ? ` · ${esc(x.note)}` : ""}</div>`).join("")}
   ${EXk.map(x => `<div class="m3">${x.avoid ? "🚫" : "🧭"} ทิศพระกาฬจร: <b class="${x.avoid ? "bad" : "mid"}t">${esc(x.show)}</b>${x.note ? ` · ${esc(x.note)}` : ""}</div>`).join("")}
