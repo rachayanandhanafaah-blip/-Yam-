@@ -17,10 +17,10 @@ sb.Y7_TEST = true; sb.fetch = async () => ({ ok: true, text: async () => sb.__ya
 sb.__inj = code => vm.runInContext(code, sb, { filename: "yam7.js(cut)" });
 const run = (code, name) => vm.runInContext(code, sb, { filename: name });
 const yam = fs.readFileSync(yamPath, "utf8"), k = yam.indexOf("\nconst PARAM");
-ok(k > 0, "พบจุดตัด const PARAM");
+ok(k < 0, "ไม่มีส่วน Scriptable (const PARAM)");
 (async () => { try {
   run(fs.readFileSync(path.join(dir, "shim.js"), "utf8"), "shim.js");
-  try { new vm.Script(yam); ok(false, "(ข้อมูล) ไฟล์เต็มไม่ควรอ่านเป็นสคริปต์ปกติได้"); } catch (e) { ok(true, "ไฟล์เต็มอ่านเป็นสคริปต์ปกติไม่ได้ (ต้องตัดตามตัวโหลดใน index.html) · " + e.message); }
+  try { new vm.Script(yam); ok(true, "ไฟล์เต็มอ่านเป็นสคริปต์เว็บปกติได้โดยตรง"); } catch (e) { ok(false, "ไฟล์เต็มมี syntax error: " + e.message); }
   sb.__yamText = yam; run(fs.readFileSync(path.join(dir, "loader.js"), "utf8"), "loader.js");
   run("Y7L.boot(__yamText, code => { (0, eval)(code); })".replace("(0, eval)(code)", "__inj(code)"), "boot"); 
   ok(run("typeof computeAll", "t") === "function" && run("typeof dashboardHTML", "t") === "function", "computeAll/dashboardHTML นิยามแล้ว");
@@ -43,6 +43,8 @@ ok(k > 0, "พบจุดตัด const PARAM");
   click("yam://theme?m=light"); els.dash.onload && els.dash.onload();
   ok(/<style id="ltcss" media="all">/.test(sd()) && htmlEl.attrs["data-theme"] === "light", "โหมดสว่าง → media=all และ data-theme=light");
   click("yam://theme?m=dark"); ok(/<style id="ltcss" media="not all">/.test(sd()) && htmlEl.attrs["data-theme"] === "dark", "โหมดมืด → media=not all");
+  click("yam://theme?m=auto"); click("yam://theme?sys=light"); ok(JSON.parse(mem["yam7fs:" + run("F_SETTINGS", "t")]).theme === "dark", "สลับแบบ Satta7 จาก auto(light) → dark");
+  click("yam://theme"); ok(JSON.parse(mem["yam7fs:" + run("F_SETTINGS", "t")]).theme === "light", "สลับแบบ Satta7 จาก dark → light");
   click("yam://fsz?l=2"); ok(/<body class="fs2">/.test(sd()), "yam://fsz?l=2 → body.fs2");
   const t0 = sd(); click("yam://menu"); ok(els.sheet.hidden === false && /โหมดสี/.test(els.sbody.innerHTML) && /ขนาดตัวอักษร/.test(els.sbody.innerHTML), "เมนูเปิด มีโหมดสี + ขนาดอักษร");
   click("yam://t2mode"); await new Promise(r => setTimeout(r, 200)); ok(sd().length > 50000, "yam://t2mode จับใหม่ไม่ error");
