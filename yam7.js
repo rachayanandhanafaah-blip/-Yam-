@@ -2994,6 +2994,7 @@ html,body{max-width:100%;overflow-x:hidden}
 #sumc .dt.now{box-shadow:0 0 0 3px rgba(var(--gr),.18),0 0 10px rgba(var(--gr),.55)}
 .tg.good{background:color-mix(in srgb,var(--good) 16%,transparent)}.tg.bad{background:color-mix(in srgb,var(--bad) 14%,transparent)}.tg.mid{background:color-mix(in srgb,var(--mid) 16%,transparent)}
 .tp.on{color:var(--ongold)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top);pointer-events:none;z-index:99;background:linear-gradient(180deg,rgba(38,36,31,.38),rgba(38,36,31,0))}
 .t2t.tapping .cell:not(.rp):not(.rb){opacity:.45;filter:saturate(.5)}
 </style><style>
 /* ===== v7.6.3 การ์ดภาพรวมกระชับ (แบบ ข): ลดหัว/ระยะห่าง ตัดเส้นคั่นแถวล่าง · ตัวหนังสือไม่ต่ำกว่า ๑๐px (รอง) / ๑๓.๕px (หลัก) ===== */
